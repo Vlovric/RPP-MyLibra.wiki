@@ -2,7 +2,12 @@
 
 ## 1. O projektu
 
-Ovdje pišemo ukratko o projektu.
+Ovaj projekt je nastao kao ideja da se napravi aplikacija za knjižnicu koja će koristiti zaposlenicima za obavljanje posla, ali i članovima knjižnice koji će moći vidjeti neke informacije kao što su dostupnost knjiga. Ova aplikacija je zapravo klasična stolna aplikacija za knjižnice s proširenjem na javnu stranu tj. na članove knjižnice. Bitno je napomenuti da je aplikacija namijenjena da je koristi više naručitelja(knjižnica) iako će za ovaj projekt biti definiran samo jedan. Radi toga nam je potrebna uloga administratora kao korisničke podrške.
+Shodno tome, aplikacija ima 3 vrste korisnika: običan korisnik (član knjižnice), zaposlenika i administratora sustava.
+* Administrator - administratori su razvojni tim aplikacije (u sklopu ovog projekta naš tim) te korisnička podrška. Uloga administratora jedina može registrirati nove zaposlenike knjižnice na sljedeći način: kupnjom našeg softvera administratori dodaju knjižnicu i njene zaposlenike u bazu podataka. Ako postojeća knjižnica zaposli novog zaposlenika ili otpusti postojećeg, kontaktira administratore koji podešavaju stanje u bazi podataka.
+* Zaposlenik knjižnice - uloga koja upravlja podacima o knjižnici tako da unosi informacije o knjigama i njihovu količinu, pregledava stanje posuđenih knjiga, posudbe i količinu. Također vide recenzije na knjige što pišu članovi knjižnice. Zaposlenici knjižnice jedini mogu registrirati nove članove tako što ti članovi moraju fizički doći u knjižnicu kako bi se izbjeglo lažno registriranje članova.
+* Član knjižnice - uloga i korisnički podaci za svakog člana se dobivaju u knjižnici. Članovi mogu pregledavati sve knjige, posuđivati, rezervirati ukoliko knjiga nije na stanju, pisati recenzije, primati obavijesti i pisati zapisnik.
+
 
 ## 2. Projektni tim
 
