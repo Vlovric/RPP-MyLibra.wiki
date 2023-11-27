@@ -1,3 +1,4 @@
+Autori: Viktor Lovrić, David Matijanić
 # Tehnička dokumentacija
 
 ## 1. Specifikacija korisničkih zahtjeva
