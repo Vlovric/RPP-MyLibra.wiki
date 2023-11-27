@@ -1,0 +1,1 @@
+Dokumentacija je inicijalno ovdje napisana te će kasnije biti ubačena u aplikaciju.
