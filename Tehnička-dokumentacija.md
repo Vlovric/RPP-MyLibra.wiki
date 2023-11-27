@@ -57,6 +57,126 @@ Ostali aspekti budućeg softverskog rješenja
 
 ### 1.3. Funkcionalni zahtjevi
 
+### 1.3.1. Funkcionalni zahtjev 1
+
+| **Identifikator** | **FZ-1** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.2. Funkcionalni zahtjev 2
+
+| **Identifikator** | **FZ-2** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.3. Funkcionalni zahtjev 3
+
+| **Identifikator** | **FZ-3** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.4. Funkcionalni zahtjev 4
+
+| **Identifikator** | **FZ-4** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.5. Funkcionalni zahtjev 5
+
+| **Identifikator** | **FZ-5** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.6. Funkcionalni zahtjev 6
+
+| **Identifikator** | **FZ-6** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.7. Funkcionalni zahtjev 7
+
+| **Identifikator** | **FZ-7** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.8. Funkcionalni zahtjev 8
+
+| **Identifikator** | **FZ-8** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.9. Funkcionalni zahtjev 9
+
+| **Identifikator** | **FZ-9** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.10. Funkcionalni zahtjev 10
+
+| **Identifikator** | **FZ-10** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.11. Funkcionalni zahtjev 11
+
+| **Identifikator** | **FZ-11** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
+### 1.3.12. Funkcionalni zahtjev 12
+
+| **Identifikator** | **FZ-12** |
+| - | - |
+| **Zahtjev** | OSustav će omogućiti... |
+| **Obrazloženje** | Obrazloženje. |
+| **Način provjere** | Način provjere, testni scenariji. |
+| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+
 ### 1.4. Nefunkcionalni zahtjevi
 
 #### 1.4.1. Izgled softvera
