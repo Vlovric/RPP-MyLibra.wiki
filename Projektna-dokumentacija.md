@@ -65,7 +65,8 @@ Cijena za održavanje i administraciju sustava ovisi o satnici našega administr
 
 ### 3.5. Ponuda naručitelju
 Autori: Magdalena Markovinović
-Naš naručitelj je Gradska knjižnica Varaždin. Naručitelj će koristiti ovu aplikaciju u jedinoj poslovnici koju ima. Shodno tome napravljena j  ponuda:
+
+Naš naručitelj je Gradska knjižnica Varaždin. Naručitelj će koristiti ovu aplikaciju u jedinoj poslovnici koju ima. Shodno tome napravljena je ponuda:
 
 Naziv proizvoda/usluge | Količina | Cijena | Ukupna cijena
 ------------  | ------------- | ----- | ------------
