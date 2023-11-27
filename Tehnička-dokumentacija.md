@@ -1,33 +1,61 @@
-Autori: Viktor Lovrić, David Matijanić
+Autori:
+- Viktor Lovrić
+- David Matijanić
 # Tehnička dokumentacija
 
 ## 1. Specifikacija korisničkih zahtjeva
 
-Kao na PI-u.
-NAPOMENA: detaljne upute na sljedećem linku: https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
-
 ### 1.1. Uvod
+Autor: _David Matijanić_
 
 #### 1.1.1. Svrha
 
-Ovdje pišemo svrhu SRS dokumenta (ne softverskog rješenja.)
+Sljedeći dokument je specifikacija korisničkih zahtjeva za softver koji ima namjenu pomoći knjižničarima i korisnicima knjižnice. Knjižničari će imati uvid u inventar, članove knjižnice te će im općenito softver olakšavati posao vođenja knjižnice. Korisnici će moći pregledavati, rezervirati i posuđivati knjige te imati uvid u svoju članarinu. Dokument sadrži detaljno obrazložene funkcionalne i nefunkcionalne zahtjeve za softver koji su namijenjeni da budu razumljivi projektnom timu za izradu softvera, odnosno našem timu od 4 osobe:
+- Domagoj Hegedušić
+- Viktor Lovrić
+- Magdalena Markovinović
+- David Matijanić
+Dokument također služi kao daljnja provjera izrađenog softvera, u fazi validacije i verifikacije, tako što opisuje i provedbu testiranja te sadrži razne podatke o testiranju.
+Dokument je pisan tako da bude razumljiv i krajnjim korisnicima, odnosno zaposlecima knjižnica i njezinim članovima, koji će koristiti ovaj softver.
 
 #### 1.1.2. Opseg
 
-Ovdje pišemo opseg.
+Softver zvan _MyLibra_ namijenjen je kao rješenje općenito za probleme vođenja knjižnica i upravljanja članovima i inventarom. Iako već postoje softveri za upravljanje knjižnicom te neke knjižnice imaju vlastitu unikatnu aplikaciju za svoje članove, ovo softversko rješenje pokušava te dvije strane objediniti u jedno rješenje, koje je skalabilno, modularno i prilagodljivo specifičnim zahtjevima svake knjižnice i njezinih članova.
+Kada je uočen sljedeći problem, predložena je izgradnja softverskog rješenja koji će sve gore navedeno realizirati. Softver, nazvan _MyLibra_ automatizira rad knjižnice te uvodi one knjižnice koje koriste taj softver u digitaliziran svijet. Softver zamjenjuje ručno vođenje inventara i popis zaposlenika. Softver također omogućuje članovima knjižnice bolju povezanost sa knjižnicom, na taj način da je lakše upravljanje sa svojom članarinom te oni mogu stalno pregledavati sve knjige, obavijesti knjižnice i posudbe.
 
 #### 1.1.3. Definicije, akronimi, skraćenice
 
-Ovdje definiramo to.
+- _MyLibra_ - naziv softverskog rješenja
+- _Administrator_ - naš projektni tim, jedini može dodavati nove knjižnice i zaposlenike knjižnice, ima uvid u sve knjižnice i njihove zaposlenike
+- _Zaposlenik_ - zaposlenik određene knjižnice, može upravljati inventarom samo knjižnice u kojoj je zaposlen
+- _Član_ - član knjižnice, vezan je uz samo jednu knjižnicu
+- _Korisnik (aplikacije)_ - odnosi se na administratore, zaposlenike i članove (ako je neka funkcionalnost primjenjiva za sve uloge)
 
 #### 1.1.4. Reference
 
-Ovdje referenciramo dokumente, web stranice.
-+ DODATI OVO KAO REFERENCA: https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
+- https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
 
 #### 1.1.5. Struktura dokumenta
 
-Ovdje opisujemo ostatak strukture dokumenta.
+_Poglavlje 1.2._ detaljno opisuje povezanost MyLibra sa ostalim sustavima, softverima i tehnologijama. Poglavlje također sadrži sažeto opisane funkcionalnosti i korisnike kojima je softver namijenjen te njihove karakteristike, a korisnici su oni navedeni u 3 uloge:
+- Administratori
+- Zaposlenici knjižnice
+- Članovi knjižnice
+Također su opisana ograničenja proizvoda i neke pretpostavke i ovisnosti o proizvodu.
+
+_Poglavlje 1.3._ detaljno definira funkcionalne zahtjeve softvera MyLibra, na taj način da dizajneri i programeri softvera mogu krenuti raditi na softveru, samo na temelju tih zahtjeva. Funkcionalni zahtjevi ovdje NISU funkcionalnosti softvera, nego potrebne funkcionalnosti zahtijevane od strane korisnika softvera.
+
+_Poglavlje 1.4._ definira nefunkcionalne zahtjeve za MyLibra, što uključuje izgled softvera, upotrebljivost, performanse, okružje i sigurnost softvera.
+
+_Poglavlje 1.5._ sadrži skicu budućeg softvera koja pomaže dizajnerima i programerima pri vizualizaciji konačnog softverskog rješenja MyLibra, a i krajnjim korisnicima da mogu predočiti kako će softver izgledati.
+
+_Poglavlje 2._ sadrži opis dizajna programskog sustava koji će ispunjavati specifične korisničke zahtjeve. Funkcionalnosti ovdje konkretno se odnose na funkcionalnosti softvera, a ne na funkcionalne zahtjeve navedene u poglavlju 1.3.
+
+_Poglavlje 3._ sadrži opis načina provedbe testiranja aplikacije. Navedene su metode testiranja i dijelovi aplikacije koji su testirani. Prikazani su podaci za prijavu u aplikaciju za sve tri uloge (admin, zaposlenik, član knjižnice).
+
+_Poglavlje 4._ sadrži opis podešavanja razvojne okoline te potrebne podatke i tehnologije.
+
+_Poglavlje 5._ opisuje uvođenje programa u rad. Konkretno, odnosi se na instaliranje programskog proizvoda kod korisnika aplikacije.
 
 ### 1.2. Općeniti opis
 
@@ -57,6 +85,8 @@ Ovdje navodimo pretpostavke i otvorena pitanja.
 Ostali aspekti budućeg softverskog rješenja
 
 ### 1.3. Funkcionalni zahtjevi
+
+Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog rješenja, nego potrebne funkcionalnosti zahtijevane od strane korisnika sustava te one uočene na temelju čestih problema pri vođenju knjižnica i članova.
 
 ### 1.3.1. Funkcionalni zahtjev 1
 
@@ -213,3 +243,7 @@ Ovdje opisujemo podešavanje razvojne okoline.
 ## 5. Uvođenje programa u rad
 
 Ovdje opisujemo uvođenje programa u rad.
+
+### 5.1. Deinstalacija programa
+
+Ovdje opisati deinstalaciju programa.
