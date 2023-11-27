@@ -65,32 +65,7 @@ _Poglavlje 4._ sadrži opis podešavanja razvojne okoline te potrebne podatke i 
 
 _Poglavlje 5._ opisuje uvođenje programa u rad. Konkretno, odnosi se na instaliranje programskog proizvoda kod korisnika aplikacije.
 
-### 1.2. Općeniti opis
-
-#### 1.2.1. Perspektiva proizvoda
-
-Ovdje stavljamo softversko rješenje u kontekst i odnos s drugim povezanim sustavima.
-
-#### 1.2.2. Funkcije proizvoda
-
-Ovdje opisujemo funkcije proizvoda.
-
-#### 1.2.3. Karakteristike korisnika
-
-Ovdje opisujemo karakteristike korisnika.
-
-#### 1.2.4. Ograničenja
-
-Ovdje opisujemo ograničenja.
-+ DODATI: ograničenje WPF pa korisnici nemaju mobilnu aplikaciju nego desktop
-
-#### 1.2.5. Pretpostavke i ovisnosti
-
-Ovdje navodimo pretpostavke i otvorena pitanja.
-
-#### 1.2.6. Ostalo
-
-Ostali aspekti budućeg softverskog rješenja
+_**#VIkTOR#**_
 
 ### 1.3. Funkcionalni zahtjevi
 
