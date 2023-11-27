@@ -65,14 +65,15 @@ Cijena za održavanje i administraciju sustava ovisi o satnici našega administr
 
 ### 3.5. Ponuda naručitelju
 Autori: Magdalena Markovinović
+Naš naručitelj je Gradska knjižnica Varaždin. Naručitelj će koristiti ovu aplikaciju u jedinoj poslovnici koju ima. Shodno tome napravljena j  ponuda:
 
 Naziv proizvoda/usluge | Količina | Cijena | Ukupna cijena
 ------------  | ------------- | ----- | ------------
 Stolna aplikacija MyLibra | 1 | 16.200 | 16.200 
 Mjesečno održavanje aplikacije MyLibra | 1 | 1.120 | 1.120 
-| | Ukupno: | 17.320 eur
-| | PDV(25%) | 4.330 eur
-| | Ukupno za platiti | 21.650 eur
+| | |Ukupno: | 17.320 eur
+| | |PDV(25%) | 4.330 eur
+| | |Ukupno za platiti | 21.650 eur
 
 ## 4. Izvješće o provedbi
 Autori: 
