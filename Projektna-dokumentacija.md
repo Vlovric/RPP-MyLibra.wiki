@@ -34,7 +34,7 @@ Faza razvoja | Opis | Rok
 Planiranje projekta | Analizirati i dokumentirati potrebe naručitenja, definirati početne funkcionalne zahtjeve kako bi se izradila detaljnija analiza | 24.10.2023.
 Detaljna analiza zahtjeva | Detaljnije dokumentirati funkcionalne zahtjeve, popratiti zahtjeve dijagramima i naručitelju dostaviti okvirnu ponudu za projekt.  | 3.12.2023.
 Dizajn arhitekture sustava | Izrada modela i dijagrama koji opisuju arhitekturu i rad programskog rješenja | 3.12.2023.
-Dizajn arhitekture sustava | Izgraditi arhitekturu sustava definiranu u projektnoj dokumentaciji i dizajnirati izgled aplikacije( | 23.1.2023.
+Implementacija programskog proizvoda i dizajn korisničkog sučelja  | Izgraditi arhitekturu sustava definiranu u projektnoj dokumentaciji i dizajnirati izgled aplikacije | 23.1.2023.
 
 Ovdje pišemo terminski plan projekta.
 
@@ -49,26 +49,30 @@ Domagoj Hegedušić | dhegedusi21@student.foi.hr | 0016153732 | dhegedusi21 | Pi
 Magdalena Markovinović  | mmarkovin21@student.foi.hr | 0016155896 | mmarkoovin21 | Prijava i odjava, Upravljanje članstvom, Pisanje i čitanje obavijesti.
 
 ### 3.4. Izračun troškova
-Autori: 
+Autori: Magdalena Markovinović
 
 Izračun troškova za aplikaciju MyLibra temelji se na broju potrošenih sati za svaku fazu razvoja.
 Imamo 4 člana tima, svaki od njih ima 15 eura satnicu. Faze u razvoju aplikacije su trajale određeni broj sati:
 Planiranje projekta trajalo je 10 sati.
 Detaljna analiza zahtjeva trajala 30 sati.
 Dizajn arhitekture sustava trajao je 30 sati.
-Implementacija i dizajn korisničkog sučelja je trajalo 300 sati. 
+Implementacija programskog proizvoda i dizajn korisničkog sučelja je trajalo 200 sati. 
 
-Dakle, za cjelokupnu izradu aplikacije potrebno je 370 sati rada.
-Kada pomnožimo satnicu jednog programera dobijemo 5550 eura za svakoga programera. Konačna cijena rada naših programera je 22.200 eura što je također i cijena našega proizvoda. U cijenu ne ulazi edukacija korisnika, ali se može naknadno dogovoriti.
+Dakle, za cjelokupnu izradu aplikacije potrebno je 270 sati rada.
+Kada pomnožimo satnicu jednog programera dobijemo 4.050 eura za svakoga programera. Konačna cijena rada naših programera je 16.200 eura što je također i cijena našega proizvoda. U cijenu ne ulazi fizička edukacija jer se uz aplikaciju dolaze upute.
+
 Cijena za održavanje i administraciju sustava ovisi o satnici našega administratora koja iznosi 7 eura po satu. Ukupna cijena održavanja iznositi će 1.120 eura mjesečno. Hitne intervencije (izvan radog vremena) se naplaćuju se 100 eura.
 
-
- 
-
 ### 3.5. Ponuda naručitelju
-Autori: 
+Autori: Magdalena Markovinović
 
-Ovdje opisujemo ponudu naručitelju.
+Naziv proizvoda/usluge | Količina | Cijena | Ukupna cijena
+------------  | ------------- | ----- | ------------
+Stolna aplikacija MyLibra | 1 | 16.200 | 16.200 
+Mjesečno održavanje aplikacije MyLibra | 1 | 1.120 | 1.120 
+| | Ukupno: | 17.320 eur
+| | PDV(25%) | 4.330 eur
+| | Ukupno za platiti | 21.650 eur
 
 ## 4. Izvješće o provedbi
 Autori: 
