@@ -140,14 +140,16 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
 #### 1.3.2. Funkcionalni zahtjev 2
+Autor: _Magdalena Markovinović_
 
 | **Identifikator** | **F02** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti svim korisnicima prijavu u aplikaciju na takav način da svaki korisnik vidi samo funkcionalnosti svoje uloge. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Obrazloženje** | Za pristup funkcionalnostima aplikacije korisnik se prethodno mora prijaviti. Aplikacija će nuditi drugačiju vrstu pristupa ovisno o ulozi korisnika. Uloge koje se razlikuju su: administrator, zaposlenik knjižnice i član knjižnice. Članovi knjižnice svoje podatke(korisničko ime i lozinku) za prijavu dobivaju nakon registracije u knjižnici. Zaposlenika registrira administrator na zahtjev voditelja knjižnice. Zaposlenik svoje podatke za registraciju daje voditelju knjižnice u pisanom obliku na prijavi za posao. Voditelj tada šalje te podatke administratoru sustava(nama) kako bi ga stavili u bazu zaposlenika. Nakon što je registriran, zaposlenik može pristupiti svojem dijelu aplikacije. Administrator mora biti dodan na samom početku izrade aplikacije u bazu te mu se mora znati korisničko ime i lozinka. 
+Svaki korisnik mora imati mogućnost odjave iz aplikacije. |
+| **Način provjere** | Unos valjanih korisničkih podataka trebao bi rezultirati uspješnom autentifikacijom, odnosno korisnici bi se trebali vidjeti u sustavu i trebali bi se moći prijaviti u sustav pomoću šifre. Svako korisnik, ovisno o svojoj razini pristupa, trebao bi vidjeti odgovarajući početni zaslon. |
+| **Prioritet** | 1 |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.3. Funkcionalni zahtjev 3
 
@@ -157,7 +159,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.4. Funkcionalni zahtjev 4
 
@@ -167,7 +169,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.5. Funkcionalni zahtjev 5
 
@@ -177,27 +179,27 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.6. Funkcionalni zahtjev 6
 
 | **Identifikator** | **F06** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje svojim članovima i dodavanjem novih članova ili brisanjem. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Obrazloženje** | Kada se osoba fizički pojavi u knjižnici i zatraži članstvo, zaposlenik tu osobu registrira u sustav nakon čega osoba postaje član knjižnice i dobiva svoj profil s podacima koje je zaposlenik prethodno definirao. Zaposlenik unosi novog člana putem forme na računalu unosom slijedećih podataka: identifikacijski broj člana, ime, prezime, datum rođenja, datum učlanjivanja, korisničko ime, lozinka, pripadni, pripadni bar kod kartice. Izdaje mu se članska iskaznica sa unikatnim barkodom koja se skenira pri posuđivanju i vraćanju knjiga. Postojeći članovi mogu produžiti članstvo. Pri otvaranju novog računa ili produljivanju postojećeg izdaje se račun. Ukoliko neki član odluči prestati biti član knjižnice, knjižnica ga može ukloniti iz sustava. |
+| **Način provjere** | Zaposlenik bi trebao imati zaslon sa svim članovima knjižnice. Nakon registracije, novo nastali član bi se trebao vidjeti na zaslonu. Novo nastali član knjižnice trebao bi biti upisan u bazu članova i trebao bi se moći prijaviti sa pripadajućim podatcima. Članu koji želi produljiti članstvo treba isplatiti račun za određeni mjesec. Za sve članove treba postojati gumb za brisanje. |
+| **Prioritet** | 1 |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.7. Funkcionalni zahtjev 7
 
 | **Identifikator** | **F07** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti pisanje i čitanje obavijesti vezanih uz knjižnicu. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Obrazloženje** | Knjižnica redovito objavljuje novosti o događajima u knjižnici. Članovi knjižnice trebali bi vidjeti objave napisane od strane zaposlenika. Zaposlenik bi trebao imati mogućnost upisa novosti koja bi sadržavala naslov i opis objave. |
+| **Način provjere** | Napisana objava bi se trebala vidjeti u aplikaciji na zaposleničkoj i članskoj strani. Objava bi trebala biti u bazi podataka. |
+| **Prioritet** | 3 |
+| **Izvor/Podrijetlo** |Uprava knjižnice |
 
 #### 1.3.8. Funkcionalni zahtjev 8
 
@@ -207,7 +209,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.9. Funkcionalni zahtjev 9
 
@@ -217,7 +219,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.10. Funkcionalni zahtjev 10
 
@@ -227,7 +229,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.11. Funkcionalni zahtjev 11
 
@@ -237,7 +239,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.12. Funkcionalni zahtjev 12
 
@@ -247,7 +249,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
 
 ### 1.4. Nefunkcionalni zahtjevi
 Autor: _David Matijanić_
