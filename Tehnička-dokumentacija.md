@@ -113,8 +113,8 @@ Razlikujemo **tri** uloge korisnika:
     - *Karakteristike*: Sve dobne skupine i različite razine obrazivanja. Računalna pismenost varira od osnovne do napredne.
     - *Razlike*: Ograničen pristup funkcionalnostima, pretražuju, rezerviraju, recenziraju knjige i slično
 
-
 #### 1.2.4. Ograničenja
+
 Aplikacija implementira kontroliranje pristupa sistemom prijave i registracije knjižnica/zaposlenika/članova te ju to čini zatvorenim sustavom. Aplikacija je dostupna samo na desktop uređajima. Aplikacija je ograničena GDPR regulativom na način da samo zaposlenici imaju uvid u popis članova i njihove osobne podatke te se članovima nigdje je pokazuju podatci ostalih članova s iznimkom recenzija koje su opcionalne. S obzirom da je aplikacija dostupna samo na desktop uređajima nema znatna hardverska ograničenja. Softversko rješenje u potpunosti zamjenjuje dosadašnji sustav te stoga nema interakciju s postojećim sustavom niti potrebu za prilagodbom.
 
 #### 1.2.5. Pretpostavke i ovisnosti
@@ -131,9 +131,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.1. Funkcionalni zahtjev 1
 
-| **Identifikator** | **FZ-1** |
+| **Identifikator** | **F01** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti administratoru dodavanje i brisanje zaposlenika knjižnice i njegovih korisničkih podataka te dodavanje i brisanje knjižnica. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -141,9 +141,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.2. Funkcionalni zahtjev 2
 
-| **Identifikator** | **FZ-2** |
+| **Identifikator** | **F02** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti svim korisnicima prijavu u aplikaciju na takav način da svaki korisnik vidi samo funkcionalnosti svoje uloge. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -151,9 +151,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.3. Funkcionalni zahtjev 3
 
-| **Identifikator** | **FZ-3** |
+| **Identifikator** | **F03** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti upravljanje katalogom knjiga knjižnice. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -161,9 +161,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.4. Funkcionalni zahtjev 4
 
-| **Identifikator** | **FZ-4** |
+| **Identifikator** | **F04** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje posudbama knjiga. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -171,9 +171,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.5. Funkcionalni zahtjev 5
 
-| **Identifikator** | **FZ-5** |
+| **Identifikator** | **F05** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje vraćanjem knjiga. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -181,9 +181,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.6. Funkcionalni zahtjev 6
 
-| **Identifikator** | **FZ-6** |
+| **Identifikator** | **F06** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje svojim članovima i dodavanjem novih članova ili brisanjem. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -191,9 +191,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.7. Funkcionalni zahtjev 7
 
-| **Identifikator** | **FZ-7** |
+| **Identifikator** | **F07** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti pisanje i čitanje obavijesti vezanih uz knjižnicu. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -201,9 +201,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.8. Funkcionalni zahtjev 8
 
-| **Identifikator** | **FZ-8** |
+| **Identifikator** | **F08** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti članovima pretraživanje i filtriranje knjiga. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -211,9 +211,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.9. Funkcionalni zahtjev 9
 
-| **Identifikator** | **FZ-9** |
+| **Identifikator** | **F09** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti članovima rezervaciju posudbe knjige. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -221,9 +221,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.10. Funkcionalni zahtjev 10
 
-| **Identifikator** | **FZ-10** |
+| **Identifikator** | **F10** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti članovima pisanje i pregled recenzija na pročitane knjige. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -231,9 +231,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.11. Funkcionalni zahtjev 11
 
-| **Identifikator** | **FZ-11** |
+| **Identifikator** | **F11** |
 | - | - |
-| **Zahtjev** | Sustav će omogućiti... |
+| **Zahtjev** | Sustav će omogućiti zaposlenicima uvid u statistiku poslovanja (pregled najpopularnijih knjiga, pregled korisnika, posudbi) i generiranje izvještaja. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
@@ -241,9 +241,9 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 
 #### 1.3.12. Funkcionalni zahtjev 12
 
-| **Identifikator** | **FZ-12** |
+| **Identifikator** | **F12** |
 | - | - |
-| **Zahtjev** | OSustav će omogućiti... |
+| **Zahtjev** | OSustav će omogućiti članovima čitanje digitaliziranih knjiga unutar aplikacije. |
 | **Obrazloženje** | Obrazloženje. |
 | **Način provjere** | Način provjere, testni scenariji. |
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
