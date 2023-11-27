@@ -52,11 +52,11 @@ Magdalena Markovinović  | mmarkovin21@student.foi.hr | 0016155896 | mmarkoovin2
 Autori: Magdalena Markovinović
 
 Izračun troškova za aplikaciju MyLibra temelji se na broju potrošenih sati za svaku fazu razvoja.
-Imamo 4 člana tima, svaki od njih ima 15 eura satnicu. Faze u razvoju aplikacije su trajale određeni broj sati:
-Planiranje projekta trajalo je 10 sati.
-Detaljna analiza zahtjeva trajala 30 sati.
-Dizajn arhitekture sustava trajao je 30 sati.
-Implementacija programskog proizvoda i dizajn korisničkog sučelja je trajalo 200 sati. 
+Imamo 4 člana tima, svaki od njih ima 15 eura satnicu. Faze u razvoju aplikacije su trajale određeni broj sati: <br>
+Planiranje projekta trajalo je 10 sati. <br>
+Detaljna analiza zahtjeva trajala 30 sati. <br>
+Dizajn arhitekture sustava trajao je 30 sati. <br>
+Implementacija programskog proizvoda i dizajn korisničkog sučelja je trajalo 200 sati. <br>
 
 Dakle, za cjelokupnu izradu aplikacije potrebno je 270 sati rada.
 Kada pomnožimo satnicu jednog programera dobijemo 4.050 eura za svakoga programera. Konačna cijena rada naših programera je 16.200 eura što je također i cijena našega proizvoda. U cijenu ne ulazi fizička edukacija jer se uz aplikaciju dolaze upute.
