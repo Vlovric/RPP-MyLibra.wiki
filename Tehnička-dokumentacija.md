@@ -285,7 +285,7 @@ Autor: _David Matijanić_
 #### 2.1.2. Specifikacija slučaja korištenja "Prijava i odjava"
 | **Prijava i odjava** | **F02** |
 | - | - |
-| **Kratki opis** | Aplikacija će omogućiti da se zaposlenici mogu prijaviti u sustav te će prijava omogućiti pristup svim postojećim funkcionalnostima softverskog rješenja. Nakon korištenja, korisnik se može odjaviti što ga vraća na zaslon za prijavu. |
+| **Kratki opis** | Aplikacija će omogućiti da se sudionici mogu prijaviti u sustav te će prijava omogućiti pristup svim postojećim funkcionalnostima softverskog rješenja ovisno o ulozi. Nakon korištenja, korisnik se može odjaviti što ga vraća na zaslon za prijavu. |
 | **Sudionici** | Član knjižnice,  Zaposlenik knjižnice, Administrator |
 | **Okidač** | Bilo koji od sudionika želi koristiti aplikaciju |
 | **Iznimke** | Nije primjenjivo |
@@ -295,7 +295,23 @@ Autor: _David Matijanić_
 | **Preconditions** | Korisnik(sudionik) ima podatke za pristup aplikaciji |
 | **Post-conditions** | Mogućnost korištenja aplikacije |
 
-#### 2.1.2. Specifikacija slučaja korištenja "Prijava i odjava"
+#### 2.1.3. Dijagram za fz02 (neki dijagram)
+
+#### 2.1.4. Specifikacija slučaja korištenja "Upravljanje članstvom"
+| **Upravljanje članstvom** | **F06** |
+| - | - |
+| **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti registraciju, produljenje i brisanje članstva u knjižnici. |
+| **Sudionici** | Zaposlenik knjižnice |
+| **Okidač** | Zelja osobe da se registrira, produlji članstvo ili izbriše članstvo  |
+| **Iznimke** | Nije primjenjivo |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
+| **Standardni proces** | (1)Osoba izražava želju za učlanjenjem u knjižnicu, (2)Zaposlenik knjižnice upisuje sve potrebne podatke u formu, (3)Pri unosu podataka skenira bar kod nove kartice, (4)  Osoba dobiva svoju karticu i korisničke podatke |
+| **Alternativni proces 1** | (1) Osoba ima želju za produljenjem članstva u knjižnici, (2) Zaposlenik ulazi u profil korisnika pritišće gumb za prosuljenje članstva, (3) Proces generira račun za produljenje i mijenja datum članstva |
+| **Alternativni proces 2** | (1) Osoba ima želju za brisanjem u knjižnici, (2) Zaposlenik ulazi u profil korisnika pritišće gumb za brisanje članstva, (3) Osoba više nije član knjižnice i ne prikazuje se na zaslonu s članovima |
+| **Preconditions** | Korisnik(sudionik) nije član knjižnice, želi produljiti članstvo ili ga želi obrisati |
+| **Post-conditions** | (Ne)Korištenje usluga knjižnice |
+
+#### 2.1.5. Dijagram za fz06 (neki dijagram)
 
 #### 2.1.2. Specifična tema 2...
 
