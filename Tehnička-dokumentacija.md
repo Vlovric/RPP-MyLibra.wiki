@@ -1,6 +1,7 @@
 Autori:
 - Viktor Lovrić
 - David Matijanić
+
 # Tehnička dokumentacija
 
 ## 1. Specifikacija korisničkih zahtjeva
@@ -95,7 +96,7 @@ Ostali aspekti budućeg softverskog rješenja
 
 Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog rješenja, nego potrebne funkcionalnosti zahtijevane od strane korisnika sustava te one uočene na temelju čestih problema pri vođenju knjižnica i članova.
 
-### 1.3.1. Funkcionalni zahtjev 1
+#### 1.3.1. Funkcionalni zahtjev 1
 
 | **Identifikator** | **FZ-1** |
 | - | - |
@@ -105,7 +106,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.2. Funkcionalni zahtjev 2
+#### 1.3.2. Funkcionalni zahtjev 2
 
 | **Identifikator** | **FZ-2** |
 | - | - |
@@ -115,7 +116,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.3. Funkcionalni zahtjev 3
+#### 1.3.3. Funkcionalni zahtjev 3
 
 | **Identifikator** | **FZ-3** |
 | - | - |
@@ -125,7 +126,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.4. Funkcionalni zahtjev 4
+#### 1.3.4. Funkcionalni zahtjev 4
 
 | **Identifikator** | **FZ-4** |
 | - | - |
@@ -135,7 +136,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.5. Funkcionalni zahtjev 5
+#### 1.3.5. Funkcionalni zahtjev 5
 
 | **Identifikator** | **FZ-5** |
 | - | - |
@@ -145,7 +146,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.6. Funkcionalni zahtjev 6
+#### 1.3.6. Funkcionalni zahtjev 6
 
 | **Identifikator** | **FZ-6** |
 | - | - |
@@ -155,7 +156,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.7. Funkcionalni zahtjev 7
+#### 1.3.7. Funkcionalni zahtjev 7
 
 | **Identifikator** | **FZ-7** |
 | - | - |
@@ -165,7 +166,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.8. Funkcionalni zahtjev 8
+#### 1.3.8. Funkcionalni zahtjev 8
 
 | **Identifikator** | **FZ-8** |
 | - | - |
@@ -175,7 +176,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.9. Funkcionalni zahtjev 9
+#### 1.3.9. Funkcionalni zahtjev 9
 
 | **Identifikator** | **FZ-9** |
 | - | - |
@@ -185,7 +186,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.10. Funkcionalni zahtjev 10
+#### 1.3.10. Funkcionalni zahtjev 10
 
 | **Identifikator** | **FZ-10** |
 | - | - |
@@ -195,7 +196,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.11. Funkcionalni zahtjev 11
+#### 1.3.11. Funkcionalni zahtjev 11
 
 | **Identifikator** | **FZ-11** |
 | - | - |
@@ -205,7 +206,7 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
-### 1.3.12. Funkcionalni zahtjev 12
+#### 1.3.12. Funkcionalni zahtjev 12
 
 | **Identifikator** | **FZ-12** |
 | - | - |
@@ -216,16 +217,30 @@ Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog 
 | **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
 
 ### 1.4. Nefunkcionalni zahtjevi
+Autor: _David Matijanić_
 
 #### 1.4.1. Izgled softvera
 
+- **NFZ-1** - Sustav će interakciju s korisnicima provoditi preko grafičkog sučelja.
+- **NFZ-2** - Sustav će imati profesionalan izgled na strani zaposlenika i admina, a na strani člana knjižnice neće biti natrpan viškom informacija.
+
 #### 1.4.2. Upotrebljivost softvera
+
+- **NFZ-3** - Sustav će biti jednostavan za korištenje zaposlenicima knjižnice i članovima.
+- **NFZ-4** - Sustav će imati funkcionalnosti raspoređene po različitim ulogama.
 
 #### 1.4.3. Performanse softvera
 
+- **NFZ-5** - Sustav će biti dostupan 24 sata na dan.
+
 #### 1.4.4. Izvođenje softvera i okruženje
 
+- **NFZ-6** - Sustav će trebati raditi na računalima sa instaliranim Windows 10 operacijskim sustavom ili novijom verzijom.
+
 #### 1.4.5. Sigurnost i privatnost
+
+- **NFZ-7** - Korisničke uloge bit će izolirane tako da niti jedna uloga ne može vidjeti ono što nije toj ulozi namijenjeno.
+- **NFZ-8** - Knjižnice će biti izolirane tako da svi korisnici vezani uz određenu knjižnicu čitaju, mijenjaju, pišu i brišu samo one podatke vezane uz tu knjižnicu. Samo admini imaju uvid u sve knjižnice u sustavu. Svi ostali korisnici imaju osjećaj kao da se u sustavu nalazi samo njihova knjižnica.
 
 ### 1.5. Skice zaslona
 
