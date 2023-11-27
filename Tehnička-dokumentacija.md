@@ -15,13 +15,16 @@ Sljedeći dokument je specifikacija korisničkih zahtjeva za softver koji ima na
 - Viktor Lovrić
 - Magdalena Markovinović
 - David Matijanić
-Dokument također služi kao daljnja provjera izrađenog softvera, u fazi validacije i verifikacije, tako što opisuje i provedbu testiranja te sadrži razne podatke o testiranju.
+
+Dokument također služi kao daljnja provjera izrađenog softvera, u fazi validacije i verifikacije, tako što opisuje i provedbu testiranja te sadrži potrebne podatke o testiranju.
 Dokument je pisan tako da bude razumljiv i krajnjim korisnicima, odnosno zaposlecima knjižnica i njezinim članovima, koji će koristiti ovaj softver.
+
+Dokument je temeljen na predlošku definiranom u dokumentu _IEEE 830-1998 Recommended Practice for Software Requirements Specifications_.
 
 #### 1.1.2. Opseg
 
 Softver zvan _MyLibra_ namijenjen je kao rješenje općenito za probleme vođenja knjižnica i upravljanja članovima i inventarom. Iako već postoje softveri za upravljanje knjižnicom te neke knjižnice imaju vlastitu unikatnu aplikaciju za svoje članove, ovo softversko rješenje pokušava te dvije strane objediniti u jedno rješenje, koje je skalabilno, modularno i prilagodljivo specifičnim zahtjevima svake knjižnice i njezinih članova.
-Kada je uočen sljedeći problem, predložena je izgradnja softverskog rješenja koji će sve gore navedeno realizirati. Softver, nazvan _MyLibra_ automatizira rad knjižnice te uvodi one knjižnice koje koriste taj softver u digitaliziran svijet. Softver zamjenjuje ručno vođenje inventara i popis zaposlenika. Softver također omogućuje članovima knjižnice bolju povezanost sa knjižnicom, na taj način da je lakše upravljanje sa svojom članarinom te oni mogu stalno pregledavati sve knjige, obavijesti knjižnice i posudbe.
+Kada je uočen naveden problem, predložena je izgradnja softverskog rješenja koji će sve gore navedeno realizirati. Softver, nazvan _MyLibra_ automatizira rad knjižnice te uvodi one knjižnice koje koriste taj softver u digitalni svijet. Softver zamjenjuje ručno vođenje inventara i popis zaposlenika. Softver također omogućuje članovima knjižnice bolju povezanost sa knjižnicom, na taj način da je lakše upravljanje sa svojom članarinom te oni mogu stalno pregledavati sve knjige, obavijesti knjižnice i posudbe.
 
 #### 1.1.3. Definicije, akronimi, skraćenice
 
@@ -29,11 +32,14 @@ Kada je uočen sljedeći problem, predložena je izgradnja softverskog rješenja
 - _Administrator_ - naš projektni tim, jedini može dodavati nove knjižnice i zaposlenike knjižnice, ima uvid u sve knjižnice i njihove zaposlenike
 - _Zaposlenik_ - zaposlenik određene knjižnice, može upravljati inventarom samo knjižnice u kojoj je zaposlen
 - _Član_ - član knjižnice, vezan je uz samo jednu knjižnicu
-- _Korisnik (aplikacije)_ - odnosi se na administratore, zaposlenike i članove (ako je neka funkcionalnost primjenjiva za sve uloge)
+- _Korisnik (aplikacije)_ - odnosi se na administratore, zaposlenike i članove (ako je neka funkcionalnost primjenjiva na sve uloge)
 
 #### 1.1.4. Reference
 
-- https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
+1. "830-1998 - IEEE Recommended Practice for Software Requirements Specifications." IEEE, 1998. [Online]. 
+Dostupno: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+- Smjernice za izradu dokumentacije na kolegiju 
+_Razvoj programskih proizvoda_ [Online]. Dostupno: https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
 
 #### 1.1.5. Struktura dokumenta
 
@@ -41,6 +47,7 @@ _Poglavlje 1.2._ detaljno opisuje povezanost MyLibra sa ostalim sustavima, softv
 - Administratori
 - Zaposlenici knjižnice
 - Članovi knjižnice
+
 Također su opisana ograničenja proizvoda i neke pretpostavke i ovisnosti o proizvodu.
 
 _Poglavlje 1.3._ detaljno definira funkcionalne zahtjeve softvera MyLibra, na taj način da dizajneri i programeri softvera mogu krenuti raditi na softveru, samo na temelju tih zahtjeva. Funkcionalni zahtjevi ovdje NISU funkcionalnosti softvera, nego potrebne funkcionalnosti zahtijevane od strane korisnika softvera.
