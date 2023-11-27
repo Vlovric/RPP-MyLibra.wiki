@@ -283,7 +283,20 @@ Autor: _David Matijanić_
 
 ### 2.1. Funkcionalnost 1...
 
-#### 2.1.1. Specifična tema 1...
+#### 2.1.2. Specifikacija slučaja korištenja "Prijava i odjava"
+| **Prijava i odjava** | **F02** |
+| - | - |
+| **Kratki opis** | Aplikacija će omogućiti da se zaposlenici mogu prijaviti u sustav te će prijava omogućiti pristup svim postojećim funkcionalnostima softverskog rješenja. Nakon korištenja, korisnik se može odjaviti što ga vraća na zaslon za prijavu. |
+| **Sudionici** | Član knjižnice,  Zaposlenik knjižnice, Administrator |
+| **Okidač** | Bilo koji od sudionika želi koristiti aplikaciju |
+| **Iznimke** | Nije primjenjivo |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
+| **Standardni proces** | (1) Korisnik(sudionik) otvara aplikaciju, (2) Sustav prikazuje formu za prijavu, (3) Korisnik(sudionik) unosi ispravne podatke za prijavu i klikne gumb, (4) Sustav zatvara formu za prijavu i prikazuje početni izbornik |
+| **Alternativni proces 1** | (1-2) Isto kao i standardni proces, (3) Korisnik(sudionik) unosi neispravne podatke za prijavu i klikne na gumb, (4) Sustav javlja pogrešku o neispravnim podacima, (5) Korisnik(sudionik) unosi ispravne podatke, (6) Sustav zatvara formu za prijavu i prikazuje početni izbornik |
+| **Preconditions** | Korisnik(sudionik) ima podatke za pristup aplikaciji |
+| **Post-conditions** | Mogućnost korištenja aplikacije |
+
+#### 2.1.2. Specifikacija slučaja korištenja "Prijava i odjava"
 
 #### 2.1.2. Specifična tema 2...
 
