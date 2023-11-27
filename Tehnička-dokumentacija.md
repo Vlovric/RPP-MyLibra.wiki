@@ -65,7 +65,65 @@ _Poglavlje 4._ sadrži opis podešavanja razvojne okoline te potrebne podatke i 
 
 _Poglavlje 5._ opisuje uvođenje programa u rad. Konkretno, odnosi se na instaliranje programskog proizvoda kod korisnika aplikacije.
 
-_**#VIkTOR#**_
+### 1.2. Općeniti opis
+Autor: _Viktor Lovrić_
+
+#### 1.2.1. Perspektiva proizvoda
+
+MyLibra je u potpunosti samostalno softversko rješenje koje se ne integrira u neki veći posteći sustav već se implementira kao novi sustav ili sustav koji u potpunosti mijenja prethodni sustav upravljanja knjižnicom i pružanja vrijednosti članovima knjižnica. Softversko rješenje dolazi u obliku računalne aplikacije za tri vrste korisnika: administratore, zaposlenike knjižnice i članove knjižnice. Softversko rješenje koristi MS SQL bazu podataka, a koristiti će se na Microsoft Windows operacijskom sustavu.
+
+#### 1.2.2. Funkcije proizvoda
+
+Glavne funkcije softverskog rješenja i njihovi opisi:
+- **Administriranje sustava** - Administratori mogu dodavati knjižnice i zaposlenike knjižnica u sustav te ažurirati zaposlenike u slučaju zapošljenja ili odlaska zaposlenika.
+---
+- **Prijava i odjava** - Svi korisnici imaju mogućnost prijave u aplikaciju sa svojim podatcima za prijavu kao i mogućnost odjave iz aplikacije.
+---
+- **Upravljanje katalogom knjiga (zaposlenik)** - Zaposlenici knjižnice imaju mogućnost dodavanja novih knjiga na zalihe, pregledavanja postojećeg kataloga knjiga i micanja knjiga iz kataloga knjižnice što ih arhivira te mogućnost pregleda arhiviranih knjiga.
+---
+- **Posudba knjiga (zaposlenik)** - Zaposlenik knjižnice vidi rezervaciju člana knjižnice ako ju je član postavio. Kada član dođe podići knjigu, zaposlenik unosi posudbu u aplikaciju. Zaposlenik ima pregled svih posudbi i njihovih informacija. Član ima pregled svoje posudbe i informacija vezanih uz nju.
+---
+- **Vraćanje knjiga** - Nakon vraćanja knjige od strane člana, zaposlenik evidentira vraćanje i eventualno rješava kašnjenje vraćanja knjige.
+---
+- **Upravljanje članstvom (zaposlenik)** - Zaposlenik knjižnice može upisati novog člana u knjižnicu te izdaje novom članu člansku iskaznicu. Postoječi članovi mogu produžiti ili prekinuti članstvo. U slučaju upisa novog člana ili produžavanja članstva zaposlenik članu izdaje račun.
+---
+- **Pisanje i čitanje obavijesti** - Na početnoj stranici će se nalaziti panel s obavijestima (eng. News feed) za članove.
+---
+- **Pretraživanje i filtriranje knjiga (član)** - Članovi knjižnice mogu pretraživati knjige i filtrirati ih po raznim kriterijima. Zatim može pregledati informacije o knjizi i spremiti ju u svoj popis "Želim pročitati".
+---
+- **Rezervacija knjiga (član)** - Član može rezervirati knjigu ukoliko nije trenutno dostupna te dobiva obavijest kada se pojavi na zalihi ako je prvi na listi rezervacije. 
+---
+- **Pisanje i pregled recenzija (član, zaposlenik)** - Član knjižnice nakon vraćanja knjige sa posudbe može ostaviti recenziju koja se sastoji od ocjene 1-5 i opcionalnog komentara. Recenzija je vidljiva svim ostalim zaposlenicima i članovima knjižnice. 
+---
+- **Statistika poslovanja (zaposlenik)** - Zaposlenik knjižnice može pregledati statistike poslovanja po raznim kriterijima i pogledima.
+---
+- **Čitanje digitaliziranih knjiga** - Knjižnica nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije.
+---
+
+#### 1.2.3. Karakteristike korisnika
+Razlikujemo **tri** uloge korisnika:
+
+- **Administrator**
+    - *Karakteristike*: Visoka tehnička pismenost i široko razumijevanje funkcionalnosti softverskog sustava
+    - *Razlike*: Najviše ovlasti i pristup, upravljaju korisničkim računima i pružaju podršku
+- **Zaposlenik**
+    - *Karakteristike*: Uobičajeno knjižničari sa visokim obrazovanjem i različitim razinama računalne pismenosti
+    - *Razlike*: Srednja razina ovlasti i pristupa, upravljaju računima članovima i knjigama
+- **Član**
+    - *Karakteristike*: Sve dobne skupine i različite razine obrazivanja. Računalna pismenost varira od osnovne do napredne.
+    - *Razlike*: Ograničen pristup funkcionalnostima, pretražuju, rezerviraju, recenziraju knjige i slično
+
+
+#### 1.2.4. Ograničenja
+Aplikacija implementira kontroliranje pristupa sistemom prijave i registracije knjižnica/zaposlenika/članova te ju to čini zatvorenim sustavom. Aplikacija je dostupna samo na desktop uređajima. Aplikacija je ograničena GDPR regulativom na način da samo zaposlenici imaju uvid u popis članova i njihove osobne podatke te se članovima nigdje je pokazuju podatci ostalih članova s iznimkom recenzija koje su opcionalne. S obzirom da je aplikacija dostupna samo na desktop uređajima nema znatna hardverska ograničenja. Softversko rješenje u potpunosti zamjenjuje dosadašnji sustav te stoga nema interakciju s postojećim sustavom niti potrebu za prilagodbom.
+
+#### 1.2.5. Pretpostavke i ovisnosti
+
+Aplikacija MyLibra nije podložna većim promjenama u kontekstu zakonske regulative ili rada knjižnica.
+
+#### 1.2.6. Ostalo
+
+Nema ostalih aspekata problemske domene i softverskog rješenja koje treba elaborirati.
 
 ### 1.3. Funkcionalni zahtjevi
 
