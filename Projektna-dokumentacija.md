@@ -1,3 +1,4 @@
+Autori: Magdalena Markovinović
 # Projektna dokumentacija
 
 ## 1. O projektu
