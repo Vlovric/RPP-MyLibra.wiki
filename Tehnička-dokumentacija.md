@@ -151,13 +151,14 @@ Autor: _Magdalena Markovinović_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.3. Funkcionalni zahtjev 3
+Autor: _Viktor Lovrić_
 
 | **Identifikator** | **F03** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti upravljanje katalogom knjiga knjižnice. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Obrazloženje** | Sustav omogućuje zaposlenicima knjižnice da pregledaju sve knjige koje se trenutno nalaze u knjižnici. To uključuje informacije o naslovu, autoru, opisu, godini izdavanja i drugim relevantnim podacima.  Zaposlenici mogu unijeti informacije o novim knjigama koje se dodaju u katalog. Ove informacije uključuju naslov, autora, opis, godinu izdavanja i sve druge relevantne detalje o knjizi. Nakon unosa, knjiga se pohranjuje u sustav, što omogućuje njezinu evidenciju i dostupnost članovima.  Pri unosu nove knjige, zaposlenici također mogu navesti količinu primjeraka koje dodaju u knjižnički inventar. Ovo omogućuje praćenje dostupnih količina i mogućnost upravljanja zaliha.  Kada knjiga više nije dostupna ili se iz bilo kojeg razloga mora maknuti iz knjižnice, zaposlenici imaju mogućnost arhiviranja te knjige. To rezultira fizičkim uklanjanjem knjige s polica, ali se istodobno stvara zapis u sustavu koji označava da je knjiga arhivirana. Ovaj zapis sadrži informacije poput datuma arhiviranja i identifikacije zaposlenika koji je izvršio arhiviranje.  Sustav omogućuje zaposlenicima pristup popisu arhiviranih knjiga. Ovaj popis sadrži informacije o svim knjigama koje su arhivirane, uključujući datum arhiviranja i identitet zaposlenika koji je obavio tu radnju. |
+| **Način provjere** | **Testni scenarij 1**: Unos nove knjige sa popunjenim obaveznim poljima. **Provjera 1**: Sustav treba pohraniti knjigu u bazu i prikazati ju u katalogu. <br> **Testni scenarij 2**: Unos nove knjige sa praznim obaveznim poljima. **Provjera 2**: Sustav treba prikazati odgovarajuću poruku o obaveznim poljima i spriječiti spremanje praznih informacija o knjizi.<br> **Testni scenarij 3**: Provjera prikaza svih knjiga u katalogu. **Provjera 3**: Sustav treba točno prikazati sve postojeće knjige s ispravnim informacijama o naslovu, autoru, opisu itd.<br> **Testni scenarij 4**: Dodavanje više primjeraka iste knjige. **Provjera 4**: Sustav treba ažurirati kolličinu knjiga u katalogu sukladno broju dodanih primjeraka.<br> **Testni scenarij 5**: Arhiviranje knjige u katalogu. **Provjera 5**: Nakon arhiviranja knjiga treba biti uklonjena s popisa dostupnih knjiga, a zapis o arhiviranju mora biti evidentiran.<br> **Testni scenarij 6**: Pregled popisa arhiviranih knjiga **Provjera 6**: Sustav treba prikazati točne infrmacije o svim knjigama koje su arhivirane, uključujući datum arhiviranja i informacije o zaposleniku koji je izvršio arhiviranje. |
+| **Prioritet** | 1 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.4. Funkcionalni zahtjev 4
@@ -201,23 +202,25 @@ Autor: _Magdalena Markovinović_
 | **Izvor/Podrijetlo** |Uprava knjižnice |
 
 #### 1.3.8. Funkcionalni zahtjev 8
+Autor: _Viktor Lovrić_
 
 | **Identifikator** | **F08** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti članovima pretraživanje i filtriranje knjiga. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Obrazloženje** | Korisnici će moći tražiti knjige unosom naziva knjige u tražilicu. Ova funkcionalnost omogućuje brzo pronalaženje određene knjige po njenom naslovu. Korisnici će imati mogućnost filtriranja knjiga prema različitim svojstvima kao što su žanr, autor, godina izdanja, dostupnost i druga relevantna svojstva. Ovo omogućuje korisnicima preciznije traženje knjiga sukladno njihovim interesima ili potrebama. Pritiskom na knjigu, korisnik će moći vidjeti detaljne informacije o toj knjizi. Ovo uključuje naslov, autora, opis, žanr, godinu izdanja i ostale relevantne informacije. Korisnici će moći spremiti knjige u njihov popis zvan "Želim pročitati" što omogućuje korisnicima da prate knjige koje planiraju pročitati u budućnosti ili su im zanimljive. |
+| **Način provjere** | **Testni scenarij 1**: Unos točnog naziva knjige u tražilicu. **Provjera 1**: Provjeriti da se tražena knjiga pojavljuje kao rezultat pretrage.  <br> **Testni scenarij 2**: Unos djelomičnog naziva knjige u tražilicu. **Provjera 2**: Provjeriti da se tražena knjiga pojavljuje među rezultatima pretrage<br> **Testni scenarij 3**: Filtriranje knjiga po žanru, autoru, godini izdanja ili drugim svojstvima. **Provjera 3**: Provjeriti da se knjige filtriraju u skladu s odabranim kriterijima te da rezultati filtriranja odgovaraju očekivanjima.<br> **Testni scenarij 4**: Prikaz detaljnih informacija o odabranoj knjizi. **Provjera 4**: Provjeriti da se prikazuju točne informacije o naslovu, autoru, opisu, žanru, godini izdanja i drugim relevantnim podacima za odabranu knjigu.<br> **Testni scenarij 5**: Dodavanje knjige u popis "Želim pročitati". **Provjera 5**: Potvrditi da se odabrana knjiga uspješno dodaje u popis "Želim pročitati" samo za trenutnog korisnika te da se kasnije može pronaći u tom popisu.<br> **Testni scenarij 6**: Provjera korisničkog iskustva tijekom pretraživanja, filtriranja i dodavanja knjiga u popis "Želim pročitati". **Provjera 6**: Osigurati da su koraci jasni, sučelje je intuitivno i odgovara očekivanjima korisnika. |
+| **Prioritet** | 2 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.9. Funkcionalni zahtjev 9
+Autor: _Viktor Lovrić_
 
 | **Identifikator** | **F09** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti članovima rezervaciju posudbe knjige. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Obrazloženje** | Član knjižnice može rezervirati knjigu koja trenutno nije dostupna. Ovo osigurava da član ima prioritet kada knjiga postane ponovno dostupna. Sustav održava listu čekanja za rezerviranu knjigu. Članovi knjižnice koji su rezervirali knjigu smještaju se u red prema vremenu rezervacije. Kada se rezervirana knjiga pojavi na zalihi, sustav automatski obavještava zaposlenika knjižnice i prvog člana koji je knjigu stavio na listu čekanja. Član koji je prvi stavio knjigu na listu čekanja ima prioritet za posudbu te knjige čim postane dostupna. Ovo osigurava da član ima priliku posuditi knjigu prije ostalih članova koji su također rezervirali istu knjigu.|
+| **Način provjere** | **Testni scenarij 1**: Član knjižnice rezervira knjigu koja trenutno nije dostupna. **Provjera 1**: Provjeriti da se knjiga uspješno rezervira te da se član dodaje na listu čekanja za tu knjigu.<br> **Testni scenarij 2**: Više članova knjižnice rezervira istu knjigu u različito vrijeme.**Provjera 2**: Provjeriti da se članovi dodaju u red čekanja prema vremenu rezervacije.<br> **Testni scenarij 3**: Knjiga postaje dostupna nakon što je rezervirana. **Provjera 3**: Provjeriti da sustav automatski obavještava prvog člana na listi čekanja o dostupnosti knjige. <br> **Testni scenarij 4**: Provjera integriteta podataka rezerviranih knjiga u bazi podataka. **Provjera 4**: Osigurati da se informacije o rezervacijama ažuriraju ispravno te da lista čekanja odgovara stanju u bazi podataka.<br> **Testni scenarij 5**: Provjera korisničkog iskustva tijekom rezervacije i obavijesti o dostupnosti knjige. **Provjera 5**: Osigurati da su koraci jasni, da korisnici dobivaju obavijesti o rezervaciji i dostupnosti knjige te da su obavijesti točne i pravovremene.   |
+| **Prioritet** | 4 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.10. Funkcionalni zahtjev 10
