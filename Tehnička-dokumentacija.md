@@ -318,19 +318,20 @@ Autor: _David Matijanić_
 #### 2.2.2. Dijagram za fz02 (neki dijagram)
 
 ### 2.3. Funkcionalnost 3
+Autor: _Viktor Lovrić_
 
-#### 2.3.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F03** |
+#### 2.3.1. Specifikacija slučaja korištenja "Upravljanje katalogom knjiga"
+| **Upravljanje katalogom knjiga** | **F03** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija zaposlenicima omogućuje unos novih knjiga na stanje i arhiviranje knjiga sa stanja kada se fizički maknu sa polica.|
+| **Sudionici** | Zaposlenik knjižnice |
+| **Okidač** | Zaposlenik unosi novu knjigu ili količinu primjeraka na stanje. Zaposlenik arhivira knjigu iz kataloga. |
+| **Iznimke** | Nisu popunjena obavezna polja. |
+| **Stanje sustava nakon pojave iznimke** | Spriječava se obavljanje operacije i obaviješta se zaposlenika da mora popuniti obavezna polja. |
+| **Standardni proces** | **Unos**:<br>(1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove knjige.<br> (3) Zaposlenik upisuje potrebne informacije.<br> (4) Zaposlenik pritišće gumb za spremanje.<br> (5) Sustav pohranjuje knjigu na stanje knjižnice i sve unesene informacije.<br> **Arhiviranje**:<br> (1) Zaposlenik otvara ekran za arhiviranje.<br> (2) Zaposlenik odabire koju knjigu želi arhivirati.<br> (3) Zaposlenik pritišće gumb za arhiviranje.<br> (4) Sustav sprema knjigu u popis arhiviranih knjiga i detalje o arhivaciji.<br> (5) Sustav miče knjigu iz kataloga. |
+| **Alternativni proces** | **Unos A**:<br> (1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove količine postojeće knjige.<br> (3) Zaposlenik odabire postojeću knjigu na stanju.<br> (4) Zaposlenik unosi novo dobivenu količinu primjeraka.<br> (5) Zaposlenik pritišće gumb za unos.<br> (6) Sustav sprema novo dobivenu količinu primjeraka knjige.<br> (7) Sustav obaviještava korisnike na listi za rezervaciju knjige.<br> **Unos B**:<br> Isto kao (1-3) standardni proces, tj. (1-4) alternativni proces A<br> (2) Korisnik ne unosi informacije u obavezna polja.<br> (3) Sustav priječava radnju i obaviještava zaposlenika da mora popuniti obavezna polja.|
+| **Preconditions** | Zaposlenik je prijavljen u aplikaciju. |
+| **Post-conditions** | Izvršava se željena operacija. |
 
 #### 2.3.2. Dijagram za fz03 (neki dijagram)
 
@@ -404,36 +405,38 @@ Autor: _David Matijanić_
 #### 2.7.2. Dijagram za fz07 (neki dijagram)
 
 ### 2.8. Funkcionalnost 8
+Autor: _Viktor Lovrić_
 
-#### 2.8.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F08** |
+#### 2.8.1. Specifikacija slučaja korištenja Pretraživanje i filtriranje knjiga"
+| **Pretraživanje i filtriranje knjiga** | **F08** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija korisnicima omogućava pretraživanje knjiga i filtriranje rezultata po raznim kriterijima. Korisnik odabirom knjige pregledava informacije o knjizi i može ju dodati u popis za čitanje. |
+| **Sudionici** | Član knjižnice, zaposlenik knjižnice |
+| **Okidač** | Korisnik upisuje u tražilicu knjiga i odabire filtere. |
+| **Iznimke** | Nije primjenjivo |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
+| **Standardni proces** | (1) Korisnik odlazi na ekran za pretragu ponude knjižnice.<br> (2) Korisnik upisuje ime ili djelomično ime knjige u tražilicu.<br> (3) Korisnik odabire filtere nad dobivenim rezultatima.<br> (4) Korisnik odabire željenu knjigu i pregledava njene informacije.  |
+| **Alternativni proces | **A:**<br> 1-2 kao standardni proces.<br> (3) Sustav vraća da nema rezultata.<br> **B:**<br> 1-4 kao standardni proces.<br> (5) Korisnik dodaje knjigu u popis "Želim pročitati".|
+| **Preconditions** | Korisnik mora biti prijavljen. |
+| **Post-conditions** | Korisnik pregledava informacije o knjizi i opcionalno ju dodaje u popis.|
 
 #### 2.8.2. Dijagram za fz08 (neki dijagram)
 
 ### 2.9. Funkcionalnost 9
+Autor: _Viktor Lovrić_
 
-#### 2.9.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F09** |
+#### 2.9.1. Specifikacija slučaja korištenja "Rezervacija knjiga"
+| **Rezervacija knjiga** | **F09** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija članovima omogućava rezerviranje knjiga ukoliko nisu na stanju, tj. sve su posuđene. Aplikacija korisnika obavještava kada knjiga dođe na stanje ako je na dovoljnoj poziciji na listi rezervacije. |
+| **Sudionici** | Član knjižnice |
+| **Okidač** | Rezervacija knjige |
+| **Iznimke** | Knjiga je na stanju. |
+| **Stanje sustava nakon pojave iznimke** | Obavijestiti će se korisnika da ne može rezervirati knjigu koja je na stanju. |
+| **Standardni proces** | (1) Korisnik odabire knjigu koja nije na stanju.<br> (2) Korisnik pritišće gumb za rezerviranje.<br> (3) Sustav obaviještava korisnika da je rezervacija uspješna i koji je na listi rezervacije.<br> (4) Knjiga se pojavi na stanju.<br> (5) Sustav obaviještava korisnika o dolasku knjige na stanje ukoliko je na validnoj poziciji na listi rezervacije. |
+| **Alternativni proces | Nije primjenjivo |
+| **Preconditions** | Korisnik mora biti prijavljen. Korisnik tražilicom mora pronaći knjigu koja nije na stanju. |
+| **Post-conditions** | Korisnik je rezervirao knjigu i dobiva obavijest. |
 
 #### 2.9.2. Dijagram za fz09 (neki dijagram)
 
