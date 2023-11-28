@@ -130,14 +130,15 @@ Nema ostalih aspekata problemske domene i softverskog rješenja koje treba elabo
 Navedeni funkcionalni zahtjevi **ne predstavljaju** funkcionalnosti softverskog rješenja, nego potrebne funkcionalnosti zahtijevane od strane korisnika sustava te one uočene na temelju čestih problema pri vođenju knjižnica i članova.
 
 #### 1.3.1. Funkcionalni zahtjev 1
+Autor: _David Matijanić_
 
 | **Identifikator** | **F01** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti administratoru dodavanje i brisanje zaposlenika knjižnice i njegovih korisničkih podataka te dodavanje i brisanje knjižnica. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
-| **Izvor/Podrijetlo** | Naziv dokumenta kojim je zahtjev propisan ili dionika. |
+| **Obrazloženje** | Općenita sigurnost bilo kojeg sustava sa korisničkim i raznim privatnim podacima je bitna. Softver koji ne vrši provjeru unosa podataka i provjeru _tko_ unosi podatke riskira sigurnost ostalih korisnika, tako što omogućuje lažno predstavljanje pojedinaca kao netko tko nisu. Tako bi konkretan softver za knjižnicu riskirao lažno predstavljanje zlonamjernih osoba kao knjižnica koje onda mogu na razne načine krasti podatke članova njihove "knjižnice". Jedan način provjere bio bi da se knjižnice čitaju iz nekakvog servisa ili popisa knjižnica te onemogućili prijavu knjižnicama koje nisu na popisu, no, to rješenje nije praktično za konkretan projekt i s obzirom na veličinu projekta (jedna knjižnica), a i budžet (ta jedna knjižnica kupuje projekt), nije potrebno toliko razrađivati ovu funkcionalnost. Trenutna ideja je da se nove knjižnice, ukoliko žele koristiti naš sustav, jave administratorima sustava (našem timu) koji ih onda dodaje u sustav, odnosno dodaje knjižnicu i profile za njezine zaposlenike. Uzimajući u obzir veličinu projekta (broj knjižnica u inicijalnoj verziji), također je planirano da se za dodavanje, odnosno brisanje zaposlenika određena knjižnica javi administratorima. Ukoliko se pojavi interes od strane mnogo knjižnica (što bi nadmašilo mogućnosti administratora), ova funkcionalnost bi se mogla dodatno doraditi kako više ne bi bilo potrebno kontaktirati administratore. |
+| **Način provjere** | **Testni scenarij 1**: Administrator dodaje novu knjižnicu u sustav. **Provjera 1**: Knjižnica je dodana u sustav. <br> **Testni scenarij 2**: Administrator dodaje novog zaposlenika za određenu knjižnicu. **Provjera 2**: Zaposlenik je dodan u sustav, dobio je svoj korisnički račun i podatke sa kojim se može prijaviti te je vezan uz knjižnicu na koju je dodan (vidi samo njezine podatke). <br> **Testni scenarij 3**: Administrator briše zaposlenika iz sustava. **Provjera 3**: Zaposlenik se sa postojećim korisničkim podacima koje je dobio više ne može prijaviti. Administratori također više ne vide popis zaposlenika u tablici svih zaposlenika za neku knjižnicu. |
+| **Prioritet** | 2 |
+| **Izvor/Podrijetlo** | Administratori sustava i uprava knjižnice |
 
 #### 1.3.2. Funkcionalni zahtjev 2
 Autor: _Magdalena Markovinović_
@@ -162,26 +163,29 @@ Autor: _Viktor Lovrić_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.4. Funkcionalni zahtjev 4
+Autor: _David Matijanić_
 
 | **Identifikator** | **F04** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje posudbama knjiga. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Obrazloženje** | Jedna od glavnih svrha knjižnice je upravo posuđivanje knjiga te je razumno da ako se dio posla knjižnice želi automatizirati ili bar djelomično poboljšati i ubrzati, to bi bila prva stvar koja bi se pokušala ostvariti u softveru. Ručno vođenje evidencija knjiga i posudbi je pogodno greškama te se može, ako je ozbiljnija greška, dogoditi se da neki član uopće ne vrati knjigu. Još jedna prednost rješenja ovog problema softverski je to što se ne mora konstantno misliti na i računati kašnjenje. Osmišljeno rješenje bi omogućilo korisnicima da označe posudbu u aplikaciji te zaposlenici tada vide da je knjiga označena za posudbu. Nakon što član fizički dođe posuditi tu knjigu, softver određuje trajanje posudbe, pamti člana i knjigu te se o tome više ne mora razmišljati. Dovoljno je da zaposlenik otvori popis sa svim posudbama i imat će dostupne sve informacije, o knjigama, članovima, posudbama, datumu posudbe, kašnjenju... |
+| **Način provjere** | **Testni scenarij 1**: Član u aplikaciji označuje posudbu knjige. **Provjera 1**: Zaposlenik u softveru vidi da je određena knjiga označena za posudbu. <br> **Testni scenarij 2**: Član fizički dolazi po knjigu, knjiga se uzima te se skenira barkod knjige i člana. **Provjera 2**: Zaposlenik bi trebao vidjeti na popisu posudbi da se pojavila nova posudba sa ispravnom knjigom, ispravnim članom i ispravnim datumom posudbe. |
+| **Prioritet** | 2 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.5. Funkcionalni zahtjev 5
+Autor: _David Matijanić_
 
 | **Identifikator** | **F05** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti zaposlenicima upravljanje vraćanjem knjiga. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Obrazloženje** | Posuđivanje knjige ne može biti "krađa" knjige, odnosno svaka posuđena knjiga treba se vratiti. Tako bi bilo ispravno da softver pamti sve posudbe, ali da se može upravljati i vraćanjem knjige, a ne da se mora ručno uklanjati informacija o posudbi. Pošto knjige imaju svoj unikatni barkod i članovi svoju člansku iskaznicu, skeniranjem knjige i iskaznice posudba bi se automatski označila kao gotova (kasni ili je vratio na vrijeme). Tako bi se olakšao proces vraćanja i članovima, a pogotovo zaposlenicima knjižnice. Zaposlenik ne bi morao tražiti točnog člana i knjigu u hrpi posudbi na tom popisu. |
+| **Način provjere** | **Testni scenarij 1**: Član kasni sa vraćanjem knjige (barkod knjige i člana nije skeniran unutar definiranog roka posudbe). **Provjera 1**: Određena posudba bi na popisu posudbi trebala imati označene dane kašnjenja koji su točno izračunati. <br> **Testni scenarij 2**: Član je vratio knjigu na vrijeme (barkod knjige i člana su skenirani prije kraja zadnjeg datuma posudbe). **Provjera 2**: Posudba bi se trebala maknuti iz popisa aktivnih posudbi na strani zaposlenika. Na popisu gotovih posudbi, posudba bi trebala imati ispravne informacije. <br> **Testni scenarij 3**: Član vraća knjigu, ali nakon što je istekao rok za vraćanje. **Provjera 3**: Posudba se stavlja u popis gotovih posudbi, ali piše da je kasnila i točan broj dana kašnjenja. |
+| **Prioritet** | 2 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.6. Funkcionalni zahtjev 6
+Autor: _Magdalena Markovinović_
 
 | **Identifikator** | **F06** |
 | - | - |
@@ -192,6 +196,7 @@ Autor: _Viktor Lovrić_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.7. Funkcionalni zahtjev 7
+Autor: _Magdalena Markovinović_
 
 | **Identifikator** | **F07** |
 | - | - |
@@ -224,6 +229,7 @@ Autor: _Viktor Lovrić_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.10. Funkcionalni zahtjev 10
+Autor: _Domagoj Hegedušić_
 
 | **Identifikator** | **F10** |
 | - | - |
@@ -234,6 +240,7 @@ Autor: _Viktor Lovrić_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.11. Funkcionalni zahtjev 11
+Autor: _Domagoj Hegedušić_
 
 | **Identifikator** | **F11** |
 | - | - |
@@ -244,6 +251,7 @@ Autor: _Viktor Lovrić_
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 #### 1.3.12. Funkcionalni zahtjev 12
+Autor: _Domagoj Hegedušić_
 
 | **Identifikator** | **F12** |
 | - | - |
