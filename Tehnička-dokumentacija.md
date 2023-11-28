@@ -416,7 +416,7 @@ Autor: _Viktor Lovrić_
 | **Iznimke** | Nije primjenjivo |
 | **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
 | **Standardni proces** | (1) Korisnik odlazi na ekran za pretragu ponude knjižnice.<br> (2) Korisnik upisuje ime ili djelomično ime knjige u tražilicu.<br> (3) Korisnik odabire filtere nad dobivenim rezultatima.<br> (4) Korisnik odabire željenu knjigu i pregledava njene informacije.  |
-| **Alternativni proces | **A:**<br> 1-2 kao standardni proces.<br> (3) Sustav vraća da nema rezultata.<br> **B:**<br> 1-4 kao standardni proces.<br> (5) Korisnik dodaje knjigu u popis "Želim pročitati".|
+| **Alternativni proces** | **A:**<br> 1-2 kao standardni proces.<br> (3) Sustav vraća da nema rezultata.<br> **B:**<br> 1-4 kao standardni proces.<br> (5) Korisnik dodaje knjigu u popis "Želim pročitati".|
 | **Preconditions** | Korisnik mora biti prijavljen. |
 | **Post-conditions** | Korisnik pregledava informacije o knjizi i opcionalno ju dodaje u popis.|
 
@@ -434,7 +434,7 @@ Autor: _Viktor Lovrić_
 | **Iznimke** | Knjiga je na stanju. |
 | **Stanje sustava nakon pojave iznimke** | Obavijestiti će se korisnika da ne može rezervirati knjigu koja je na stanju. |
 | **Standardni proces** | (1) Korisnik odabire knjigu koja nije na stanju.<br> (2) Korisnik pritišće gumb za rezerviranje.<br> (3) Sustav obaviještava korisnika da je rezervacija uspješna i koji je na listi rezervacije.<br> (4) Knjiga se pojavi na stanju.<br> (5) Sustav obaviještava korisnika o dolasku knjige na stanje ukoliko je na validnoj poziciji na listi rezervacije. |
-| **Alternativni proces | Nije primjenjivo |
+| **Alternativni proces** | Nije primjenjivo |
 | **Preconditions** | Korisnik mora biti prijavljen. Korisnik tražilicom mora pronaći knjigu koja nije na stanju. |
 | **Post-conditions** | Korisnik je rezervirao knjigu i dobiva obavijest. |
 
