@@ -283,9 +283,26 @@ Autor: _David Matijanić_
 
 ## 2. Dizajn softverskog sustava
 
-### 2.1. Funkcionalnost 1...
+### 2.1. Funkcionalnost 1
 
-#### 2.1.2. Specifikacija slučaja korištenja "Prijava i odjava"
+#### 2.1.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F01** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.1.2. Dijagram za fz01 (neki dijagram)
+
+### 2.2. Funkcionalnost 2
+
+#### 2.2.1. Specifikacija slučaja korištenja "Prijava i odjava"
 | **Prijava i odjava** | **F02** |
 | - | - |
 | **Kratki opis** | Aplikacija će omogućiti da se sudionici mogu prijaviti u sustav te će prijava omogućiti pristup svim postojećim funkcionalnostima softverskog rješenja ovisno o ulozi. Nakon korištenja, korisnik se može odjaviti što ga vraća na zaslon za prijavu. |
@@ -298,9 +315,62 @@ Autor: _David Matijanić_
 | **Preconditions** | Korisnik(sudionik) ima podatke za pristup aplikaciji |
 | **Post-conditions** | Mogućnost korištenja aplikacije |
 
-#### 2.1.3. Dijagram za fz02 (neki dijagram)
+#### 2.2.2. Dijagram za fz02 (neki dijagram)
 
-#### 2.1.4. Specifikacija slučaja korištenja "Upravljanje članstvom"
+### 2.3. Funkcionalnost 3
+
+#### 2.3.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F03** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.3.2. Dijagram za fz03 (neki dijagram)
+
+### 2.4. Funkcionalnost 4
+
+#### 2.4.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F04** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.4.2. Dijagram za fz04 (neki dijagram)
+
+### 2.5. Funkcionalnost 5
+
+#### 2.5.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F05** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.5.2. Dijagram za fz05 (neki dijagram)
+
+### 2.6. Funkcionalnost 6
+
+#### 2.6.1. Specifikacija slučaja korištenja "Upravljanje članstvom"
 | **Upravljanje članstvom** | **F06** |
 | - | - |
 | **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti registraciju, produljenje i brisanje članstva u knjižnici. |
@@ -314,11 +384,112 @@ Autor: _David Matijanić_
 | **Preconditions** | Korisnik(sudionik) nije član knjižnice, želi produljiti članstvo ili ga želi obrisati |
 | **Post-conditions** | (Ne)Korištenje usluga knjižnice |
 
-#### 2.1.5. Dijagram za fz06 (neki dijagram)
+#### 2.6.2. Dijagram za fz06 (neki dijagram)
 
-#### 2.1.2. Specifična tema 2...
+### 2.7. Funkcionalnost 7
 
-Ovo svatko "copy-pastea" naslove te piše svoje.
+#### 2.7.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F07** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.7.2. Dijagram za fz07 (neki dijagram)
+
+### 2.8. Funkcionalnost 8
+
+#### 2.8.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F08** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.8.2. Dijagram za fz08 (neki dijagram)
+
+### 2.9. Funkcionalnost 9
+
+#### 2.9.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F09** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.9.2. Dijagram za fz09 (neki dijagram)
+
+### 2.10. Funkcionalnost 10
+
+#### 2.10.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F010** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.10.2. Dijagram za fz10 (neki dijagram)
+
+### 2.11. Funkcionalnost 11
+
+#### 2.11.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F011** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.11.2. Dijagram za fz11 (neki dijagram)
+
+### 2.12. Funkcionalnost 12
+
+#### 2.12.1. Specifikacija slučaja korištenja "XYZ"
+| **Prijava i odjava** | **F012** |
+| - | - |
+| **Kratki opis** | |
+| **Sudionici** | |
+| **Okidač** | |
+| **Iznimke** | |
+| **Stanje sustava nakon pojave iznimke** | |
+| **Standardni proces** | |
+| **Alternativni proces 1** | |
+| **Preconditions** | |
+| **Post-conditions** ||
+
+#### 2.12.2. Dijagram za fz12 (neki dijagram)
+
+### 2.13 Specifična tema 1
+### 2.14 Specifična tema 2.....
 
 ## 3. Podaci o testiranju
 
