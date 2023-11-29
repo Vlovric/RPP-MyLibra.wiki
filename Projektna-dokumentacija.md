@@ -36,8 +36,6 @@ Detaljna analiza zahtjeva | Detaljnije dokumentirati funkcionalne zahtjeve, popr
 Dizajn arhitekture sustava | Izrada modela i dijagrama koji opisuju arhitekturu i rad programskog rješenja | 3.12.2023.
 Implementacija programskog proizvoda i dizajn korisničkog sučelja  | Izgraditi arhitekturu sustava definiranu u projektnoj dokumentaciji i dizajnirati izgled aplikacije | 23.1.2023.
 
-Ovdje pišemo terminski plan projekta.
-
 ### 3.3. Zaduženja članova tima
 Autori: Magdalena Markovinović
 
