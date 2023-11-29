@@ -255,10 +255,10 @@ Autor: _Domagoj Hegedušić_
 
 | **Identifikator** | **F12** |
 | - | - |
-| **Zahtjev** | OSustav će omogućiti članovima čitanje digitaliziranih knjiga unutar aplikacije. |
-| **Obrazloženje** | Obrazloženje. |
-| **Način provjere** | Način provjere, testni scenariji. |
-| **Prioritet** | Od 1 (najveći) do 5 (najmanji) |
+| **Zahtjev** | Sustav će omogućiti članovima čitanje digitaliziranih knjiga unutar aplikacije. |
+| **Obrazloženje** | Funkcionalnost predstavlja element modernizacije knjižničnih usluga unutar softvera. Cilj je omogućiti članovima knjižnice pristup digitalnim verzijama knjiga putem softvera što donosi niz prednosti u odnosu na fizičko podizanje knjige. Raspon dostupnih naslova se može svakodnevno povećavati, a članovi će moći te knjige čitati izravno unutar MyLibra aplikacije, eliminirajući potrebu za dodatnim alatima ili vanjskim platformama. Sustav također omogućuje članovima da istovremeno posuđuju knjige, a i čitaju digitalne, što povećava fleksibilnost knjižničnog iskustva. Funkcionalnost također održava suvremene trendove i prilagođava se potrebama članova koji preferiraju digitalne formate. Digitalno čitanje knjiga povećava dostupnost osobama s posebnim potrebama, omogućavajući prilagodbu fontova, pozadine i drugih parametara. Također, osobe koje se suočavaju s ograničenjima poput smanjene pokretljivosti ili otežanog pristupa knjižnici imaju velike koristi od ovog oblika čitanja knjiga. |
+| **Način provjere** | **Testni scenarij 1:** Član odabire digitalnu knjigu za čitanje. **Provjera 1:** Provjeriti da član može pregledati dostupne digitalne knjige u aplikaciji. Potvrditi da član može odabrati knjigu za čitanje. <br> **Testni scenarij 2:** Član čita digitalnu knjigu unutar aplikacije. **Provjera 2**: Osigurati da član može otvoriti odabranu digitalnu knjigu i čitati je unutar aplikacije. Provjeriti jesu li funkcionalnosti poput pomicanja stranica i povećavanja ispravno implementirane. <br> **Testni scenarij 3:** Član želi čitati digitalnu i fizičku knjigu istovremeno. **Provjera 3:** Provjeriti može li član posuditi drugu knjigu dok još uvijek čita digitalnu knjigu. Osigurati da sustav ispravno upravlja istovremenim čitanjem digitalne knjige i posuđivanjem nove. <br> **Testni scenarij 4:**  Povećanje dostupnosti za različite korisničke skupine. **Provjera 4:** Osigurati da su opcije prilagodbe veličine fonta, pozadine i sličnog dostupne korisnicima s posebnim potrebama. Uvjeriti se da su funkcionalnosti prilagodbe intuitivne i prijateljske za korisnike s posebnim potrebama. <br> **Testni scenarij 5:** Obratiti pozornost na sigurnost digitalnih knjiga. **Provjera 5:** Osigurati da softver poštuje autorska prava te spriječiti neovlašteno kopiranje i distribuciju digitalnih knjiga.|
+| **Prioritet** | 4 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
 ### 1.4. Nefunkcionalni zahtjevi
