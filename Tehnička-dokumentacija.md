@@ -201,8 +201,8 @@ Autor: _Magdalena Markovinović_
 | **Identifikator** | **F07** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti pisanje i čitanje obavijesti vezanih uz knjižnicu. |
-| **Obrazloženje** | Knjižnica redovito objavljuje novosti o događajima u knjižnici. Članovi knjižnice trebali bi vidjeti objave napisane od strane zaposlenika. Zaposlenik bi trebao imati mogućnost upisa novosti koja bi sadržavala naslov i opis objave. |
-| **Način provjere** | Napisana objava bi se trebala vidjeti u aplikaciji na zaposleničkoj i članskoj strani. Objava bi trebala biti u bazi podataka. |
+| **Obrazloženje** | Knjižnica redovito objavljuje novosti o događajima u knjižnici. Članovi knjižnice trebali bi vidjeti objave napisane od strane zaposlenika. Zaposlenik bi trebao imati mogućnost upisa novosti koja bi sadržavala naslov i opis objave. Objave bi imale mogućnost ponovnog uređivanja tj. ispravljanja grešaka. |
+| **Način provjere** |**Testni scenari 1:** Zaposlenik piše i objavljuje novu objavu na zaslonu za novosti. **Provjera 1:** Zaposlenik može vidjeti napisanu objavu u listi objava. Član vidi tu objavu na svojoj strani aplikacije. Objava je upisana u bazu podataka.<br> **Testni scenari 2:** Zaposlenik želi urediti krivo napisanu objavu pritiskom na gumb "uredi". **Provjera 2:** Zaposlenik može vidjeti ažuriranu objavu u listi objava. Član vidi tu objavu na svojoj strani aplikacije. Objava je ažurirana u bazu podataka.|
 | **Prioritet** | 3 |
 | **Izvor/Podrijetlo** |Uprava knjižnice |
 
