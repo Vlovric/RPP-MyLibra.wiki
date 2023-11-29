@@ -499,21 +499,22 @@ Autor: _Viktor Lovrić_
 
 #### 2.12.2. Dijagram za fz12 (neki dijagram)
 
-### 2.13 Specifična tema 1
-### 2.14 Specifična tema 2.....
+## 3. Kompletan model podataka (Era model)
 
-## 3. Podaci o testiranju
+![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/24a5af5eade4b771383721f553b4e8542476d1ee/Documentation/ERA%20model.png)
+
+## 4. Podaci o testiranju
 
 Ovdje navodimo i opisujemo podatke o testiranju.
 
-## 4. Podešavanje razvojne okoline
+## 5. Podešavanje razvojne okoline
 
 Ovdje opisujemo podešavanje razvojne okoline.
 
-## 5. Uvođenje programa u rad
+## 6. Uvođenje programa u rad
 
 Ovdje opisujemo uvođenje programa u rad.
 
-### 5.1. Deinstalacija programa
+### 6.1. Deinstalacija programa
 
 Ovdje opisati deinstalaciju programa.
