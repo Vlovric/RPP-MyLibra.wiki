@@ -484,18 +484,19 @@ Autor: _Viktor Lovrić_
 
 ### 2.12. Funkcionalnost 12
 
-#### 2.12.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F012** |
+#### 2.12.1. Specifikacija slučaja korištenja "Čitanje digitaliziranih knjiga"
+| **Čitanje digitaliziranih knjiga** | **F012** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije. |
+| **Sudionici** | Član knjižnice |
+| **Okidač** | Korisnik želi čitati knjigu bez odlaska u knjižnicu te odabire opciju digitalnog čitanja. |
+| **Iznimke** | Nije primjenjivo. |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
+| **Standardni proces** | (1) Korisnik filtrira knjige prema opciji "Digitalne" te mu se prikazuje ekran svih digitaliziranih knjiga. <br>(2) Korisnik odabire digitalnu knjigu koju želi čitati. <br>(3) Korisniku se otvara novi ekran koji prikazuje knjigu unutar aplikacije. <br>(4) Korisnik prilagođava veličinu fonta i boju pozadine prema svojim potrebama. <br>(5) Korisnik čita knjigu te po završetku čitanja dodaje oznaku da zna do koje stranice je došao. |
+| **Alternativni proces** | Nije primjenjivo. |
+| **Preconditions** | Korisnik je prijavljen u aplikaciju. |
+| **Post-conditions** | Korisniku je uspješno omogućena opcija čitanja knjige bez odlaska u knjižnicu i podizanja iste |
+
 
 #### 2.12.2. Dijagram za fz12 (neki dijagram)
 
