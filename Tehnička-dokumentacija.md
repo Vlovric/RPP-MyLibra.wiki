@@ -397,18 +397,18 @@ Autor: _Viktor Lovrić_
 
 ### 2.7. Funkcionalnost 7
 
-#### 2.7.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F07** |
+#### 2.7.1. Specifikacija slučaja korištenja "Pisanje i čitanje obavijesti"
+| **Pisanje i čitanje obavijesti** | **F07** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti pisanje i uređivanje obavijesti o knjižnici, a članu čitanje tih obavijesti. |
+| **Sudionici** | Zaposlenik, Čaln knjižnice |
+| **Okidač** | Novi događaj/radionica u knjižnici |
+| **Iznimke** | Nije primjenivo |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenivo |
+| **Standardni proces** | (1) Zaposlenik otvara formu za novu objavu<br> (2) Zaposlenik piše objavu i pritišće gumb "objavi"<br> (3) Objava je vidljiva na zaslonu s objavama i spremljena je u bazu<br> (4) Član knjižnice vidi objavu na svojoj strani aplikacije |
+| **Alternativni proces** | (1) Zaposlenik uočava grešku u napisanoj objavi <br> (2) Pritišće gumb uredi, ispravlja grešku i sprema objavu <br> (3) Ažurirana objava se vidi na zaslonu s objavama i promjenjena je u bazi |
+| **Preconditions** | (Ne)Napisana objava |
+| **Post-conditions** | Vidljivost objave n azaslonu |
 
 #### 2.7.2. Dijagram za fz07 (neki dijagram)
 
