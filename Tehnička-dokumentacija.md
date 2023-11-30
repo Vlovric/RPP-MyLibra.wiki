@@ -449,7 +449,7 @@ Autor: _Viktor Lovrić_
 
 ### 2.10. Funkcionalnost 10
 
-#### 2.10.1. Specifikacija slučaja korištenja "XYZ"
+#### 2.10.1. Specifikacija slučaja korištenja "Pisanje i pregled recenzija"
 | **Pisanje i pregled recenzija** | **F010** |
 | - | - |
 | **Kratki opis** | Aplikacija će omogućiti članovima knjižnice pisanje recenzija na pročitane knjige i pregled recenzija od drugih korisnika. |
@@ -466,18 +466,19 @@ Autor: _Viktor Lovrić_
 
 ### 2.11. Funkcionalnost 11
 
-#### 2.11.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F011** |
+#### 2.11.1. Specifikacija slučaja korištenja "Statistika poslovanja"
+| **Statistika poslovanja** | **F011** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Sustav omogućuje zaposlenicima pregled statistike poslovanja i generiranje izvještaja za pojedinu statistiku. |
+| **Sudionici** | Zaposlenik knjižnice |
+| **Okidač** | Zaposlenik ima potrebu za analizom statistike knjižnice. |
+| **Iznimke** | Nije primjenjivo. |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
+| **Standardni proces** | (1) Zaposlenik odabire opciju za pregled statistike. <br>(2) Zaposlenik odabire vrstu statistike koju želi pregledati (financijska statistika, statistika članstva, statistika posudbi i sl.). <br>(3) Zaposleniku se prikazuje odabrana statistika. <br>(4) Nakon pregleda statistike, zaposlenik odabire opciju "Kreiraj izvještaj". <br>(5) Zaposleniku se otvara novi ekran s prikazanim izvještajem. <br>(6) Zaposlenik sprema izvještaj na računalo u obliku pdf-a. |
+| **Alternativni proces** | Nije primjenjivo. |
+| **Preconditions** | (1) Korisnik je prijavljen u aplikaciju. <br>(2) Korisnik ima ulogu zaposlenika. |
+| **Post-conditions** | Zaposlenik uspješno analizira statistiku poslovanja te sprema generirani izvještaj na računalo. |
+
 
 #### 2.11.2. Dijagram za fz11 (neki dijagram)
 
