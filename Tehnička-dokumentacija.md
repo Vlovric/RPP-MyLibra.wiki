@@ -450,17 +450,17 @@ Autor: _Viktor Lovrić_
 ### 2.10. Funkcionalnost 10
 
 #### 2.10.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F010** |
+| **Pisanje i pregled recenzija** | **F010** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Aplikacija će omogućiti članovima knjižnice pisanje recenzija na pročitane knjige i pregled recenzija od drugih korisnika. |
+| **Sudionici** | Član knjižnice |
+| **Okidač** | Korisnik odabire opciju pisanja recenzije. |
+| **Iznimke** | Nije ispunjeno obavezno polje za ocjenu. |
+| **Stanje sustava nakon pojave iznimke** | Sprječava se objavljivanje recenzije i obavještava se korisnika da mora upisati ocjenu. |
+| **Standardni proces** | (1) Korisnik odabire opciju pisanja recenzije. <br>(2) Korisnik upisuje potrebne podatke kao što su ocjena i komentar. <br>(3) Korisnik odabire gumb za objavljivanje recenzije. <br>(4) Sustav pohranjuje recenziju u bazu podataka. <br>(5) Sustav prikazuje korisnikovu recenziju u listi svih recenzija. |
+| **Alternativni proces** | (1) Korisnik odabire opciju pisanja recenzije. <br>(2) Korisnik ne upisuje podatak u obavezna polja tj. polje za ocjenu. <br>(3) Korisnik odabire gumba za objavljivanje recenzije. <br>(4) Sustav obustavlja radnju te obavještava korisnika da nije ispunio obvezna polja. |
+| **Preconditions** | (1) Član je prijavljen u aplikaciju. <br>(2) Član je prethodno posudio knjigu u knjižnici. |
+| **Post-conditions** | Korisnikova recenzija postaje vidljiva svim članovima knjižnice. |
 
 #### 2.10.2. Dijagram za fz10 (neki dijagram)
 
