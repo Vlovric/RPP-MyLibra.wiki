@@ -385,11 +385,10 @@ Autor: _Viktor Lovrić_
 | **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti registraciju, produljenje i brisanje članstva u knjižnici. |
 | **Sudionici** | Zaposlenik knjižnice |
 | **Okidač** | Zelja osobe da se registrira, produlji članstvo ili izbriše članstvo  |
-| **Iznimke** | Nije primjenjivo |
-| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
-| **Standardni proces** | (1)Osoba izražava želju za učlanjenjem u knjižnicu, (2)Zaposlenik knjižnice upisuje sve potrebne podatke u formu, (3)Pri unosu podataka skenira bar kod nove kartice, (4)  Osoba dobiva svoju karticu i korisničke podatke |
-| **Alternativni proces 1** | (1) Osoba ima želju za produljenjem članstva u knjižnici, (2) Zaposlenik ulazi u profil korisnika pritišće gumb za prosuljenje članstva, (3) Proces generira račun za produljenje i mijenja datum članstva |
-| **Alternativni proces 2** | (1) Osoba ima želju za brisanjem u knjižnici, (2) Zaposlenik ulazi u profil korisnika pritišće gumb za brisanje članstva, (3) Osoba više nije član knjižnice i ne prikazuje se na zaslonu s članovima |
+| **Iznimke** | Zaposlenik nije unio obavezne podatke o članu |
+| **Stanje sustava nakon pojave iznimke** | Zaustavlja se proces spremanja člana u bazu i javlja se greška za ispravljanje tih podataka. |
+| **Standardni proces** | **Registracija:**(1)Osoba izražava želju za učlanjenjem u knjižnicu<br> (2)Zaposlenik knjižnice upisuje sve potrebne podatke u formu<br> (3)Pri unosu podataka skenira bar kod nove kartice<br> (4)  Osoba dobiva svoju karticu i korisničke podatke<br>**Produljenje:**<br> (1) Osoba ima želju za produljenjem članstva u knjižnici<br> (2) Zaposlenik ulazi u profil korisnika pritišće gumb za produljenje članstva<br> (3) Proces generira račun za produljenje i mijenja datum članstva<br> **Brisanje:** <br>(1) Osoba ima želju za brisanjem u knjižnici<br> (2) Zaposlenik ulazi u profil korisnika pritišće gumb za brisanje članstva<br> (3) Osoba više nije član knjižnice i ne prikazuje se na zaslonu s članovima|
+| **Alternativni proces** | **A:**<br> (1) Zaposlenik nije unesao sve obavezne podatke u registracijsku formu<br> (2) Javlja se greška o obaveznom upisu tih podataka <br> (3) Sustav vraća zaposlenika na zaslon registracije<br> **B:** <br> (1) Zaposlenik je unio krive podatke o korisniku ili korisnik želi izmijeniti svoje podatke<br> (2) Zaposlenik pritišće tipku uredi i odabire određenog korisnika<br> (3) Otvara se forma slična registraciji<br> (4) Zaposlenik mijenja podatke i sprema ih <br> (5) Ažurirani podatci su vidljivi u tablici s članovima |
 | **Preconditions** | Korisnik(sudionik) nije član knjižnice, želi produljiti članstvo ili ga želi obrisati |
 | **Post-conditions** | (Ne)Korištenje usluga knjižnice |
 
