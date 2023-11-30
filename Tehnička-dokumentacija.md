@@ -476,7 +476,7 @@ Autor: _Viktor Lovrić_
 | **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
 | **Standardni proces** | (1) Zaposlenik odabire opciju za pregled statistike. <br>(2) Zaposlenik odabire vrstu statistike koju želi pregledati (financijska statistika, statistika članstva, statistika posudbi i sl.). <br>(3) Zaposleniku se prikazuje odabrana statistika. <br>(4) Nakon pregleda statistike, zaposlenik odabire opciju "Kreiraj izvještaj". <br>(5) Zaposleniku se otvara novi ekran s prikazanim izvještajem. <br>(6) Zaposlenik sprema izvještaj na računalo u obliku pdf-a. |
 | **Alternativni proces** | Nije primjenjivo. |
-| **Preconditions** | (1) Korisnik je prijavljen u aplikaciju. <br>(2) Korisnik ima ulogu zaposlenika. |
+| **Preconditions** | Korisnik je prijavljen u aplikaciju. Korisnik ima ulogu zaposlenika. |
 | **Post-conditions** | Zaposlenik uspješno analizira statistiku poslovanja te sprema generirani izvještaj na računalo. |
 
 
