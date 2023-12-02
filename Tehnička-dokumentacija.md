@@ -291,6 +291,14 @@ Autor: _David Matijanić_
 
 ## 2. Dizajn softverskog sustava
 
+## 2. Dizajn softverskog sustava
+
+### 2.0 Opis slučajeva korištenja
+U slučaju korištenja su četiri aktora: administrator, zaposlenik knjižnice, član knjižnice i sam sustav MyLibra. Administrator, zaposlenik i član se obavezno moraju prijaviti u sustav (F02) nakon čega mogu koristiti sustav. Administrator može dodavati knjižnice i zaposlenike (F01). Zaposlenik nakon prijavljivanja u sustav (F02) može registrirati nove članove (F06), dodavati ili uklanjati knjige sa stanja (F03), upravljati posudbama (F04), upravljati vraćanjem knjiga (F05), pregledavati statistike poslovanja (F11) ili pisati obavijesti za članove knjižnice (F07). Član knjižnice nakon prijavljivanja (F02) može čitati obavijesti (F07), pretraživati knjige (F08), rezervirati knjige ako nisu na stanju (F11), čitati digitalizirane knjige (F12), posuditi knjige fizičkim dolaskom u knjižnicu (F04), vratiti knjige fizičkim dolaskom u knjižnicu (F05) i pisati recenzije na vraćene knjige (F10). Sam sustav MyLibra ima slučaj korištenja generirati statistiku poslovanja koju onda zaposlenik može pregledati  (F11).
+
+![Dijagram slučajeva korištenja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/2a2dbb14758cc5094857ea6b0c55f9fbd9a00dfc/Documentation/Use%20Case%20Diagram.jpg)
+
+
 ### 2.1. Funkcionalnost 1
 
 #### 2.1.1. Specifikacija slučaja korištenja "XYZ"
@@ -340,12 +348,16 @@ Autor: _Viktor Lovrić_
 | **Okidač** | Zaposlenik unosi novu knjigu ili količinu primjeraka na stanje. Zaposlenik arhivira knjigu iz kataloga. |
 | **Iznimke** | Nisu popunjena obavezna polja. |
 | **Stanje sustava nakon pojave iznimke** | Spriječava se obavljanje operacije i obaviješta se zaposlenika da mora popuniti obavezna polja. |
-| **Standardni proces** | **Unos**:<br>(1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove knjige.<br> (3) Zaposlenik upisuje potrebne informacije.<br> (4) Zaposlenik pritišće gumb za spremanje.<br> (5) Sustav pohranjuje knjigu na stanje knjižnice i sve unesene informacije.<br> **Arhiviranje**:<br> (1) Zaposlenik otvara ekran za arhiviranje.<br> (2) Zaposlenik odabire koju knjigu želi arhivirati.<br> (3) Zaposlenik pritišće gumb za arhiviranje.<br> (4) Sustav sprema knjigu u popis arhiviranih knjiga i detalje o arhivaciji.<br> (5) Sustav miče knjigu iz kataloga. |
-| **Alternativni proces** | **Unos A**:<br> (1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove količine postojeće knjige.<br> (3) Zaposlenik odabire postojeću knjigu na stanju.<br> (4) Zaposlenik unosi novo dobivenu količinu primjeraka.<br> (5) Zaposlenik pritišće gumb za unos.<br> (6) Sustav sprema novo dobivenu količinu primjeraka knjige.<br> (7) Sustav obaviještava korisnike na listi za rezervaciju knjige.<br> **Unos B**:<br> Isto kao (1-3) standardni proces, tj. (1-4) alternativni proces A<br> (2) Korisnik ne unosi informacije u obavezna polja.<br> (3) Sustav priječava radnju i obaviještava zaposlenika da mora popuniti obavezna polja.|
+| **Standardni proces** | **Unos A**:<br>(1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove knjige.<br> (3) Zaposlenik upisuje potrebne informacije.<br> (4) Zaposlenik pritišće gumb za spremanje.<br> (5) Sustav pohranjuje knjigu na stanje knjižnice i sve unesene informacije.<br> **Unos B**:<br> (1) Zaposlenik otvara ekran za upravljanje katalogom.<br> (2) Zaposlenik odabire unos nove količine postojeće knjige.<br> (3) Zaposlenik odabire postojeću knjigu na stanju.<br> (4) Zaposlenik unosi novo dobivenu količinu primjeraka.<br> (5) Zaposlenik pritišće gumb za unos.<br> (6) Sustav sprema novo dobivenu količinu primjeraka knjige.<br> (7) Sustav obaviještava korisnike na listi za rezervaciju knjige.<br> **Arhiviranje**:<br> (1) Zaposlenik otvara ekran za arhiviranje.<br> (2) Zaposlenik odabire koju knjigu želi arhivirati.<br> (3) Zaposlenik pritišće gumb za arhiviranje.<br> (4) Sustav sprema knjigu u popis arhiviranih knjiga i detalje o arhivaciji.<br> (5) Sustav miče knjigu iz kataloga. |
+| **Alternativni proces** | **Unos A:**<br>(1) Isto kao (1-2)<br>(2) Zaposlenik ne upisuje potrebne informacije.<br> (3) Zaposlenik pritišće gumb za spremanje.<br> (4) Sustav sprječava radnju i obaviještava zaposlenika.<br> **Unos B:**<br> (1) Isto kao (1-3)<br> (2) Zaposlenik ne unosi novo dobivenu količinu primjeraka ili unosi neispravan unos.<br> (3) Zaposlenik pritišće gumb za unos.<br> (4) Sustav sprječava radnju i obaviještava zaposlenika. <br>**Arhiviranje:**<br> (1) Kao u standardnom procesu.<br> (2) Zaposlenik ne odabire knjigu.<br> (3) Sustav sprječava radnju i obaviještava zaposlenika.|
 | **Preconditions** | Zaposlenik je prijavljen u aplikaciju. |
 | **Post-conditions** | Izvršava se željena operacija. |
 
-#### 2.3.2. Dijagram za fz03 (neki dijagram)
+#### 2.3.2. Dijagram aktivnosti unosa nove knjige
+![Dijagram aktivnosti unosa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20unos.jpg)
+
+#### 2.3.3. Dijagram aktivnosti arhiviranja knjige
+![Dijagram aktivnosti arhiviranja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20arhiviranje.jpg)
 
 ### 2.4. Funkcionalnost 4
 
@@ -426,7 +438,7 @@ Autor: _Magdalena Markovinović_
 ### 2.8. Funkcionalnost 8
 Autor: _Viktor Lovrić_
 
-#### 2.8.1. Specifikacija slučaja korištenja Pretraživanje i filtriranje knjiga"
+#### 2.8.1. Specifikacija slučaja korištenja "Pretraživanje i filtriranje knjiga"
 | **Pretraživanje i filtriranje knjiga** | **F08** |
 | - | - |
 | **Kratki opis** | Aplikacija korisnicima omogućava pretraživanje knjiga i filtriranje rezultata po raznim kriterijima. Korisnik odabirom knjige pregledava informacije o knjizi i može ju dodati u popis za čitanje. |
@@ -435,11 +447,12 @@ Autor: _Viktor Lovrić_
 | **Iznimke** | Nije primjenjivo |
 | **Stanje sustava nakon pojave iznimke** | Nije primjenjivo |
 | **Standardni proces** | (1) Korisnik odlazi na ekran za pretragu ponude knjižnice.<br> (2) Korisnik upisuje ime ili djelomično ime knjige u tražilicu.<br> (3) Korisnik odabire filtere nad dobivenim rezultatima.<br> (4) Korisnik odabire željenu knjigu i pregledava njene informacije.  |
-| **Alternativni proces** | **A:**<br> 1-2 kao standardni proces.<br> (3) Sustav vraća da nema rezultata.<br> **B:**<br> 1-4 kao standardni proces.<br> (5) Korisnik dodaje knjigu u popis "Želim pročitati".|
+| **Alternativni proces** | **A:**<br> (1) (1-2) kao standardni proces.<br> (2) Sustav vraća da nema rezultata.<br> **B:**<br> (1) (1-4) kao standardni proces.<br> (2) Korisnik dodaje knjigu u popis "Želim pročitati".|
 | **Preconditions** | Korisnik mora biti prijavljen. |
 | **Post-conditions** | Korisnik pregledava informacije o knjizi i opcionalno ju dodaje u popis.|
 
-#### 2.8.2. Dijagram za fz08 (neki dijagram)
+#### 2.8.2. Dijagram aktivnosti
+![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f9246472f8c48a6bd1a4a3059cbd3efdd122b90e/Documentation/F08%20aktivnost.jpg)
 
 ### 2.9. Funkcionalnost 9
 Autor: _Viktor Lovrić_
@@ -457,7 +470,8 @@ Autor: _Viktor Lovrić_
 | **Preconditions** | Korisnik mora biti prijavljen. Korisnik tražilicom mora pronaći knjigu koja nije na stanju. |
 | **Post-conditions** | Korisnik je rezervirao knjigu i dobiva obavijest. |
 
-#### 2.9.2. Dijagram za fz09 (neki dijagram)
+#### 2.9.2. Dijagram aktivnosti
+![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/a2951d9a1f843ca8e8597a083e177b632daf6f09/Documentation/F09%20aktivnost.jpg)
 
 ### 2.10. Funkcionalnost 10
 
