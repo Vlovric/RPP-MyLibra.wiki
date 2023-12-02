@@ -311,6 +311,7 @@ Autor: _David Matijanić_
 ### 2.2. Funkcionalnost 2
 
 #### 2.2.1. Specifikacija slučaja korištenja "Prijava i odjava"
+Autor: _Magdalena Markovinović_
 | **Prijava i odjava** | **F02** |
 | - | - |
 | **Kratki opis** | Aplikacija će omogućiti da se sudionici mogu prijaviti u sustav te će prijava omogućiti pristup svim postojećim funkcionalnostima softverskog rješenja ovisno o ulozi. Nakon korištenja, korisnik se može odjaviti što ga vraća na zaslon za prijavu. |
@@ -380,6 +381,7 @@ Autor: _Viktor Lovrić_
 ### 2.6. Funkcionalnost 6
 
 #### 2.6.1. Specifikacija slučaja korištenja "Upravljanje članstvom"
+Autor: _Magdalena Markovinović_
 | **Upravljanje članstvom** | **F06** |
 | - | - |
 | **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti registraciju, produljenje i brisanje članstva u knjižnici. |
@@ -387,8 +389,8 @@ Autor: _Viktor Lovrić_
 | **Okidač** | Zelja osobe da se registrira, produlji članstvo ili izbriše članstvo  |
 | **Iznimke** | Zaposlenik nije unio obavezne podatke o članu |
 | **Stanje sustava nakon pojave iznimke** | Zaustavlja se proces spremanja člana u bazu i javlja se greška za ispravljanje tih podataka. |
-| **Standardni proces** | **Registracija:** <br> (1)Osoba izražava želju za učlanjenjem u knjižnicu<br> (2)Zaposlenik knjižnice upisuje sve potrebne podatke u formu<br> (3)Pri unosu podataka skenira bar kod nove kartice<br> (4)  Osoba dobiva svoju karticu i korisničke podatke<br>**Produljenje:**<br> (1) Osoba ima želju za produljenjem članstva u knjižnici<br> (2) Zaposlenik ulazi u profil korisnika pritišće gumb za prosuljenje članstva<br> (3) Proces generira račun za produljenje i mijenja datum članstva<br> **Brisanje:** <br>(1) Osoba ima želju za brisanjem u knjižnici<br> (2) Zaposlenik ulazi u profil korisnika pritišće gumb za brisanje članstva<br> (3) Osoba više nije član knjižnice i ne prikazuje se na zaslonu s članovima|
-| **Alternativni proces** | **A:**<br> (1) Zaposlenik nije unesao sve obavezne podatke u registracijsku formu<br> (2) Javlja se greška o obaveznom upisu tih podataka <br> (3) Sustav vraća zaposlenika na zaslon registracije<br> **B:** <br> (1) Zaposlenik je unio krive podatke o krisniku ili korisnik želi izmjeniti svoje podatke<br> (2) Zaposlenik pritišće tipku uredi i odabire određenog korisnika<br> (3) Otvara se forma slična registraciji<br> (4) Zaposlenik mijenja podatke i sprema ih <br> (5) Ažurirani podatci su vidljivi u tablici s članovima |
+| **Standardni proces** | **Registracija:** <br> (1)Osoba izražava želju za učlanjenjem u knjižnicu<br> (2)Zaposlenik knjižnice upisuje sve potrebne podatke u formu<br> (3)Pri unosu podataka skenira bar kod nove kartice<br> (4)  Osoba dobiva svoju karticu i korisničke podatke<br>**Produljenje:**<br> (1) Osoba ima želju za produljenjem članstva u knjižnici<br> (2) Zaposlenik odabire profil korisnika u tablici pritišće gumb za prosuljenje članstva<br> (3) Proces generira račun za produljenje i mijenja datum članstva<br> **Brisanje:** <br>(1) Osoba ima želju za brisanjem u knjižnici<br> (2) Zaposlenik označava profil korisnika u tablici pritišće gumb za brisanje članstva<br> (3) Osoba više nije član knjižnice i ne prikazuje se na zaslonu s članovima <br>**Uređivanje:** <br> (1) Zaposlenik je unio krive podatke o krisniku ili korisnik želi izmjeniti svoje podatke<br> (2) Zaposlenik pritišće tipku uredi i odabire određenog korisnika<br> (3) Otvara se forma slična registraciji<br> (4) Zaposlenik mijenja podatke i sprema ih <br> (5) Ažurirani podatci su vidljivi u tablici s članovima|
+| **Alternativni proces** |(1) Zaposlenik nije unesao sve obavezne podatke u registracijsku formu<br> (2) Javlja se greška o obaveznom upisu tih podataka <br> (3) Sustav vraća zaposlenika na zaslon registracije<br>  |
 | **Preconditions** | Korisnik(sudionik) nije član knjižnice, želi produljiti članstvo ili ga želi obrisati |
 | **Post-conditions** | (Ne)Korištenje usluga knjižnice |
 
@@ -397,6 +399,7 @@ Autor: _Viktor Lovrić_
 ### 2.7. Funkcionalnost 7
 
 #### 2.7.1. Specifikacija slučaja korištenja "Pisanje i čitanje obavijesti"
+Autor: _Magdalena Markovinović_
 | **Pisanje i čitanje obavijesti** | **F07** |
 | - | - |
 | **Kratki opis** | Aplikacija će zaposleniku knjižnice omogućiti pisanje i uređivanje obavijesti o knjižnici, a članu čitanje tih obavijesti. |
