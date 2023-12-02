@@ -293,28 +293,28 @@ Autor: _David Matijanić_
 
 ## 2. Dizajn softverskog sustava
 
-### 2.0 Opis slučajeva korištenja
+### 2.0. Opis slučajeva korištenja
 Autor: _Viktor Lovrić_
 
 U slučaju korištenja su četiri aktora: administrator, zaposlenik knjižnice, član knjižnice i sam sustav MyLibra. Administrator, zaposlenik i član se obavezno moraju prijaviti u sustav (F02) nakon čega mogu koristiti sustav. Administrator može dodavati knjižnice i zaposlenike (F01). Zaposlenik nakon prijavljivanja u sustav (F02) može registrirati nove članove (F06), dodavati ili uklanjati knjige sa stanja (F03), upravljati posudbama (F04), upravljati vraćanjem knjiga (F05), pregledavati statistike poslovanja (F11) ili pisati obavijesti za članove knjižnice (F07). Član knjižnice nakon prijavljivanja (F02) može čitati obavijesti (F07), pretraživati knjige (F08), rezervirati knjige ako nisu na stanju (F11), čitati digitalizirane knjige (F12), posuditi knjige fizičkim dolaskom u knjižnicu (F04), vratiti knjige fizičkim dolaskom u knjižnicu (F05) i pisati recenzije na vraćene knjige (F10). Sam sustav MyLibra ima slučaj korištenja generirati statistiku poslovanja koju onda zaposlenik može pregledati  (F11).
 
 ![Dijagram slučajeva korištenja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/2a2dbb14758cc5094857ea6b0c55f9fbd9a00dfc/Documentation/Use%20Case%20Diagram.jpg)
 
-
 ### 2.1. Funkcionalnost 1
+Autor: _David Matijanić_
 
 #### 2.1.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F01** |
+| **Administriranje sustava** | **F01** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Administratori sustava mogu, u dogovoru s knjižnicom, dodati zaposlenike te knjižnice u sustav, što uključuje davanje korisničkih podataka koje onda zaposlenici knjižnice mogu koristiti kako bi se prijavili i koristili aplikaciju. Administratori mogu i ažurirati podatke o zaposlenicima, dodati nove te brisati određene zaposlenike, ukoliko knjižnica to zatraži. Prije dodavanja zaposlenika knjižnice, administratori u sustav dodaju i knjižnicu koja će biti povezana na te zaposlenike. |
+| **Sudionici** | Administrator knjižnice, Zaposlenik knjižnice |
+| **Okidač** | Knjižnica želi korisnički račun za zaposlenika. |
+| **Iznimke** | Nisu uneseni korisnički podaci.<br>Knjižnica zaposlenika ne postoji u sustavu (prvi put zatražuju dodavanje zaposlenika). |
+| **Stanje sustava nakon pojave iznimke** | Zaposlenik nije dodan u sustav te nema korisničke podatke. |
+| **Standardni proces** | (1) Knjižnica javlja korisničke podatke administratoru.<br>(2) Administrator se prijavljuje u sustav.<br>(3) Administrator odabire opciju za dodavanje novog zaposlenika.<br>(4) Administrator unosi korisničke podatke novog zaposlenika.<br>(5) Administrator odabire knjižnicu uz koju je zaposlenik vezan.<br>(6) Sustav dodaje zaposlenika u sustav.<br>(7) Administrator javlja zaposleniku korisničke podatke koje može koristiti za prijavu. |
+| **Alternativni proces 1** | **A**<br>(1 - 3) Kao i standardni proces.<br>(4') Administrator pokušava potvrditi dodavanje zaposlenika u sustav.<br>(5') Sustav javlja poruku greške jer nisu uneseni podaci.<br>(4 - 7) Kao i standardni proces.<br>**B**<br>(1 - 2) Kao i standardni proces.<br>(3') Administrator odabire opciju za dodavanje nove knjižnice.<br>(4') Administrator unosi podatke o knjižnici.<br>(5') Sustav dodaje knjižnicu u sustav.<br>(6') Sustav zatvara formu za dodavanje knjižnice.<br>(3 - 7) Kao i standardni proces. |
+| **Preconditions** | Administrator ima svoje pristupne podatke. |
+| **Post-conditions** | Zaposlenik knjižnice sada ima korisničke podatke sa kojima se može prijaviti u sustav. |
 
 #### 2.1.2. Dijagram za fz01 (neki dijagram)
 
