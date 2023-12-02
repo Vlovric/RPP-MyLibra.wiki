@@ -378,26 +378,27 @@ Autor: _David Matijanić_
 | **Iznimke** | Knjige nema na stanju (sve su već posuđene).<br>Član ne dolazi po knjigu.<br>Član želi posuditi knjigu bez da prvo označi posudbu u aplikaciji. |
 | **Stanje sustava nakon pojave iznimke** | Član neće posuditi knjigu i neće se smanjiti broj knjiga na stanju. |
 | **Standardni proces** | (1) Član pronalazi knjigu u aplikaciji (F08).<br>(2) Član označuje da želi posuditi tu knjigu.<br>(3) Sustav izračunava rok posudbe.<br>(4) Član unutar roka dolazi u knjižnicu po knjigu.<br>(5) Zaposlenik uzima knjigu koju je taj član označio da želi posuditi.<br>(6) Zaposlenik skenira barkod na knjizi.<br>(7) Zaposlenik skenira barkod na članskoj iskaznici člana.<br>(8) Posudba se u sustavu zabilježava za tog člana i tu knjigu.<br>(9) Izračunava se trajanje posudbe.<br>(10) Član je uspješno posudio knjigu. |
-| **Alternativni proces 1** | **A**<br>(1) Kao i standardni proces.<br>(2') Član vidi da knjige nema na stanju.<br>(3') Član može rezervirati knjigu (F09).<br>**B**<br>(1 - 3) Kao i standardni proces.<br>(4') Član ne dolazi po knjigu koju je označio kao posuđenu.<br>(5') Trajanje posudbe ističe i knjiga se vraća na stanje te više nije označena za tog člana.<br>**C**<br>(1') Član dolazi u knjižnicu.<br>(2')Član pronalazi knjigu koju želi posuditi.<br>(6 - 10) Kao i standardni proces. |
+| **Alternativni proces 1** | **A**<br>(1) Kao i standardni proces.<br>(2') Član vidi da knjige nema na stanju.<br>(3') Član može rezervirati knjigu (F09).<br>**B**<br>(1 - 3) Kao i standardni proces.<br>(4') Član ne dolazi po knjigu koju je označio kao posuđenu.<br>(5') Trajanje posudbe ističe i knjiga se vraća na stanje te više nije označena za tog člana.<br>**C**<br>(1') Član dolazi u knjižnicu.<br>(2') Član pronalazi knjigu koju želi posuditi.<br>(6 - 10) Kao i standardni proces. |
 | **Preconditions** | Član je prijavljen u sustav.<br>Zaposlenik je prijavljen u sustav. |
 | **Post-conditions** | Član je posudio knjigu i posudba je zabilježena. |
 
 #### 2.4.2. Dijagram za fz04 (neki dijagram)
 
 ### 2.5. Funkcionalnost 5
+Autor: _David Matijanić_
 
-#### 2.5.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F05** |
+#### 2.5.1. Specifikacija slučaja korištenja "Vraćanje knjige"
+| **Vraćanje knjige** | **F05** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Član vraća posuđenu knjigu u knjižnicu te se za tu posudbu bilježi da je vraćena. |
+| **Sudionici** | Član knjižnice, Zaposlenik knjižnice |
+| **Okidač** | Član odluči vratiti knjigu. |
+| **Iznimke** | Član ne vraća knjigu na vrijeme. |
+| **Stanje sustava nakon pojave iznimke** | Posudba se bilježi da kasni. |
+| **Standardni proces** | (1) Član odlučuje vratiti knjigu.<br>(2) Član odlazi u knjižnicu s knjigom.<br>(3) Zaposlenik skenira barkod na knjizi.<br>(4) Zaposlenik skenira barkod članske iskaznice člana.<br>(5) Sustav označuje da je posudba vraćena.<br>(6) Član može vidjeti da je posudba vraćena u aplikaciji. |
+| **Alternativni proces 1** | **A**<br>(1') Prošao je zadnji datum za vraćanje posuđene knjige.<br>(2') Sustav posudbu označuje kao "kasni".<br>(1 - 5) Kao i standardni proces.<br>(6') Sustav izračunava potrebni iznos za platiti zbog kašnjenja.<br>(7') Član plaća iznos.<br>(8') Zaposlenik bilježi da je iznos uplaćen.<br>(8') Sustav označuje da je posudba vraćena no sa zakašnjenjem.<br>(6) Kao i standardni proces. |
+| **Preconditions** | Posudba postoji (ne može se vraćati knjiga koja nije posuđena)!<br>Zaposlenik je prijavljen u sustav. |
+| **Post-conditions** | Posudba je zabilježena kao "vraćena" ili "vraćena s kašnjenjem".<br>Knjiga je vraćena na stanje. |
 
 #### 2.5.2. Dijagram za fz05 (neki dijagram)
 
