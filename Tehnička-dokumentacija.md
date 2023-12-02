@@ -407,10 +407,10 @@ Autor: _Magdalena Markovinović_
 | **Okidač** | Novi događaj/radionica u knjižnici |
 | **Iznimke** | Nije primjenivo |
 | **Stanje sustava nakon pojave iznimke** | Nije primjenivo |
-| **Standardni proces** | (1) Zaposlenik otvara formu za novu objavu<br> (2) Zaposlenik piše objavu i pritišće gumb "objavi"<br> (3) Objava je vidljiva na zaslonu s objavama i spremljena je u bazu<br> (4) Član knjižnice vidi objavu na svojoj strani aplikacije |
+| **Standardni proces** | (1) Zaposlenik otvara formu za novu objavu<br> (2) Zaposlenik piše objavu i pritišće gumb za spremanje<br> (3) Objava je vidljiva na zaslonu s objavama i spremljena je u bazu<br> (4) Član knjižnice vidi objavu na svojoj strani aplikacije |
 | **Alternativni proces** | (1) Zaposlenik uočava grešku u napisanoj objavi <br> (2) Pritišće gumb uredi, ispravlja grešku i sprema objavu <br> (3) Ažurirana objava se vidi na zaslonu s objavama i promjenjena je u bazi |
 | **Preconditions** | (Ne)Napisana objava |
-| **Post-conditions** | Vidljivost objave n azaslonu |
+| **Post-conditions** | Vidljivost objave na zaslonu |
 
 #### 2.7.2. Dijagram za fz07 (neki dijagram)
 
