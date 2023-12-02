@@ -318,7 +318,14 @@ Autor: _David Matijanić_
 | **Preconditions** | Administrator ima svoje pristupne podatke. |
 | **Post-conditions** | Zaposlenik knjižnice sada ima korisničke podatke sa kojima se može prijaviti u sustav. |
 
-#### 2.1.2. Dijagram za fz01 (neki dijagram)
+### 2.1.2. Dijagram podataka za F01
+
+-------------------------------------------------
+
+#### 2.1.3. Dijagram klasa za F01
+
+![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f01.png)
+
 
 ### 2.2. Funkcionalnost 2
 
