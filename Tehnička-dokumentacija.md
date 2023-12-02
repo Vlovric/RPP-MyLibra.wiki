@@ -324,7 +324,10 @@ Autor: _Magdalena Markovinović_
 | **Preconditions** | Korisnik(sudionik) ima podatke za pristup aplikaciji |
 | **Post-conditions** | Mogućnost korištenja aplikacije |
 
-#### 2.2.2. Dijagram za fz02 (neki dijagram)
+#### 2.2.2. Dijagram aktivnosti
+![Dijagram aktivnosti za fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz02_jpg.JPG)
+
+#### 2.2.3. Dijagram klasa
 
 ### 2.3. Funkcionalnost 3
 Autor: _Viktor Lovrić_
@@ -394,7 +397,10 @@ Autor: _Magdalena Markovinović_
 | **Preconditions** | Korisnik(sudionik) nije član knjižnice, želi produljiti članstvo ili ga želi obrisati |
 | **Post-conditions** | (Ne)Korištenje usluga knjižnice |
 
-#### 2.6.2. Dijagram za fz06 (neki dijagram)
+#### 2.6.2. Dijagram aktivnosti
+![Dijagram aktivnosti za fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz06_jpg.JPG)
+
+#### 2.6.2. Dijagram klasa
 
 ### 2.7. Funkcionalnost 7
 
@@ -412,7 +418,10 @@ Autor: _Magdalena Markovinović_
 | **Preconditions** | (Ne)Napisana objava |
 | **Post-conditions** | Vidljivost objave na zaslonu |
 
-#### 2.7.2. Dijagram za fz07 (neki dijagram)
+#### 2.7.2. Dijagram aktivnosti
+![Dijagram aktivnosti za fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz07_jpg.JPG)
+
+#### 2.7.3. Dijagram klasa
 
 ### 2.8. Funkcionalnost 8
 Autor: _Viktor Lovrić_
