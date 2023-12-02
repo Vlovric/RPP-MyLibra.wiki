@@ -367,19 +367,20 @@ Autor: _Viktor Lovrić_
 ![Dijagram aktivnosti arhiviranja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20arhiviranje.jpg)
 
 ### 2.4. Funkcionalnost 4
+Autor: _David Matijanić_
 
 #### 2.4.1. Specifikacija slučaja korištenja "XYZ"
-| **Prijava i odjava** | **F04** |
+| **Posudba knjiga** | **F04** |
 | - | - |
-| **Kratki opis** | |
-| **Sudionici** | |
-| **Okidač** | |
-| **Iznimke** | |
-| **Stanje sustava nakon pojave iznimke** | |
-| **Standardni proces** | |
-| **Alternativni proces 1** | |
-| **Preconditions** | |
-| **Post-conditions** ||
+| **Kratki opis** | Zaposlenik može knjigu koju član želi pročitati zabilježiti kao posuđenu od tog člana. Član u aplikaciji odluči da će posuditi knjigu te kada dođe fizički u knjižnicu, zaposlenik skenira barkodove knjige i članske iskaznice člana te se u sustavu ta knjiga bilježi kao posuđena. Određuje se datum trajanja posudbe te zaposlenik vidi sve posudbe, a članovi knjižnice također vide sve svoje posudbe, prijašnje i sadašnje. |
+| **Sudionici** | Zaposlenik knjižnice, Član knjižnice |
+| **Okidač** | Član odluči posuditi knjigu. |
+| **Iznimke** | Knjige nema na stanju (sve su već posuđene).<br>Član ne dolazi po knjigu.<br>Član želi posuditi knjigu bez da prvo označi posudbu u aplikaciji. |
+| **Stanje sustava nakon pojave iznimke** | Član neće posuditi knjigu i neće se smanjiti broj knjiga na stanju. |
+| **Standardni proces** | (1) Član pronalazi knjigu u aplikaciji (F08).<br>(2) Član označuje da želi posuditi tu knjigu.<br>(3) Sustav izračunava rok posudbe.<br>(4) Član unutar roka dolazi u knjižnicu po knjigu.<br>(5) Zaposlenik uzima knjigu koju je taj član označio da želi posuditi.<br>(6) Zaposlenik skenira barkod na knjizi.<br>(7) Zaposlenik skenira barkod na članskoj iskaznici člana.<br>(8) Posudba se u sustavu zabilježava za tog člana i tu knjigu.<br>(9) Izračunava se trajanje posudbe.<br>(10) Član je uspješno posudio knjigu. |
+| **Alternativni proces 1** | **A**<br>(1) Kao i standardni proces.<br>(2') Član vidi da knjige nema na stanju.<br>(3') Član može rezervirati knjigu (F09).<br>**B**<br>(1 - 3) Kao i standardni proces.<br>(4') Član ne dolazi po knjigu koju je označio kao posuđenu.<br>(5') Trajanje posudbe ističe i knjiga se vraća na stanje te više nije označena za tog člana.<br>**C**<br>(1') Član dolazi u knjižnicu.<br>(2')Član pronalazi knjigu koju želi posuditi.<br>(6 - 10) Kao i standardni proces. |
+| **Preconditions** | Član je prijavljen u sustav.<br>Zaposlenik je prijavljen u sustav. |
+| **Post-conditions** | Član je posudio knjigu i posudba je zabilježena. |
 
 #### 2.4.2. Dijagram za fz04 (neki dijagram)
 
