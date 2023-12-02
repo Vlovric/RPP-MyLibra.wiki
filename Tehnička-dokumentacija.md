@@ -318,8 +318,8 @@ Autor: _David Matijanić_
 | **Okidač** | Bilo koji od sudionika želi koristiti aplikaciju |
 | **Iznimke** | Korisnik unosi pogrešne podatke za prijavu|
 | **Stanje sustava nakon pojave iznimke** | Javlja se greška o pogrešnoj vrsti podataka |
-| **Standardni proces** | (1) Korisnik(sudionik) otvara aplikaciju<br> (2) Sustav prikazuje formu za prijavu<br> (3) Korisnik(sudionik) unosi ispravne podatke za prijavu i klikne gumb<br> (4) Sustav zatvara formu za prijavu i prikazuje početni izbornik |
-| **Alternativni proces** | (1-2) Isto kao i standardni proces<br> (3) Korisnik(sudionik) unosi neispravne podatke za prijavu i klikne na gumb<br> (4) Sustav javlja pogrešku o neispravnim podacima<br> (5) Korisnik(sudionik) unosi ispravne podatke<br> (6) Sustav zatvara formu za prijavu i prikazuje početni izbornik |
+| **Standardni proces** | (1) Korisnik(sudionik) otvara aplikaciju<br> (2) Sustav prikazuje formu za prijavu<br> (3) Korisnik(sudionik) unosi ispravne podatke za prijavu i klikne gumb<br> (4) Sustav zatvara formu za prijavu i prikazuje početni izbornik <br> (5) Korisnik koristiaplikaciju (6) Korisnik se odjavljuje iz aplikacije |
+| **Alternativni proces** | (1-2) Isto kao i standardni proces<br> (3) Korisnik(sudionik) unosi neispravne podatke za prijavu i klikne na gumb<br> (4) Sustav javlja pogrešku o neispravnim podacima<br> (5) Korisnik(sudionik) unosi ispravne podatke<br> (6) Sustav zatvara formu za prijavu i prikazuje početni izbornik (7-8) Isto kao 5 i 6 na standardnom procesu |
 | **Preconditions** | Korisnik(sudionik) ima podatke za pristup aplikaciji |
 | **Post-conditions** | Mogućnost korištenja aplikacije |
 
