@@ -514,7 +514,7 @@ Autor: _Viktor Lovrić_
 
 ## 3. Kompletan model podataka (Era model)
 
-![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/24a5af5eade4b771383721f553b4e8542476d1ee/Documentation/ERA%20model.png)
+![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/ERA%20eng%20model.png)
 
 ## 4. Podaci o testiranju
 
