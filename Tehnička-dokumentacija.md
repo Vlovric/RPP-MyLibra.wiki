@@ -355,10 +355,15 @@ Autor: _Viktor Lovrić_
 | **Preconditions** | Zaposlenik je prijavljen u aplikaciju. |
 | **Post-conditions** | Izvršava se željena operacija. |
 
-#### 2.3.2. Dijagram aktivnosti unosa nove knjige
+#### 2.3.2 Dijagram podataka
+![Dijagram podataka](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/4ac9f9515ea23a5a464724c7eb2c6daaca2759df/Documentation/F03%20podataka.png)
+
+#### 2.3.3. Dijagram klasa
+
+#### 2.3.4. Dijagram aktivnosti unosa nove knjige
 ![Dijagram aktivnosti unosa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20unos.jpg)
 
-#### 2.3.3. Dijagram aktivnosti arhiviranja knjige
+#### 2.3.5. Dijagram aktivnosti arhiviranja knjige
 ![Dijagram aktivnosti arhiviranja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20arhiviranje.jpg)
 
 ### 2.4. Funkcionalnost 4
@@ -453,7 +458,12 @@ Autor: _Viktor Lovrić_
 | **Preconditions** | Korisnik mora biti prijavljen. |
 | **Post-conditions** | Korisnik pregledava informacije o knjizi i opcionalno ju dodaje u popis.|
 
-#### 2.8.2. Dijagram aktivnosti
+#### 2.8.2 Dijagram podataka
+![Dijagram podataka](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/4ac9f9515ea23a5a464724c7eb2c6daaca2759df/Documentation/F08%20podataka.png)
+
+#### 2.8.3. Dijagram klasa
+
+#### 2.8.4. Dijagram aktivnosti
 ![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f9246472f8c48a6bd1a4a3059cbd3efdd122b90e/Documentation/F08%20aktivnost.jpg)
 
 ### 2.9. Funkcionalnost 9
@@ -472,7 +482,12 @@ Autor: _Viktor Lovrić_
 | **Preconditions** | Korisnik mora biti prijavljen. Korisnik tražilicom mora pronaći knjigu koja nije na stanju. |
 | **Post-conditions** | Korisnik je rezervirao knjigu i dobiva obavijest. |
 
-#### 2.9.2. Dijagram aktivnosti
+#### 2.9.2 Dijagram podataka
+![Dijagram podatkaa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/4ac9f9515ea23a5a464724c7eb2c6daaca2759df/Documentation/F09%20podataka.png)
+
+#### 2.9.3. Dijagram klasa
+
+#### 2.9.4. Dijagram aktivnosti
 ![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/a2951d9a1f843ca8e8597a083e177b632daf6f09/Documentation/F09%20aktivnost.jpg)
 
 ### 2.10. Funkcionalnost 10
