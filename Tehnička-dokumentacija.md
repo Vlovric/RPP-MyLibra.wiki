@@ -1,5 +1,7 @@
 Autori:
+- Domagoj Hedegušić
 - Viktor Lovrić
+- Magdalena Markovinović
 - David Matijanić
 
 # Tehnička dokumentacija
@@ -303,7 +305,7 @@ U slučaju korištenja su četiri aktora: administrator, zaposlenik knjižnice, 
 ### 2.1. Funkcionalnost 1
 Autor: _David Matijanić_
 
-#### 2.1.1. Specifikacija slučaja korištenja "XYZ"
+#### 2.1.1. Specifikacija slučaja korištenja "Administriranje sustava"
 | **Administriranje sustava** | **F01** |
 | - | - |
 | **Kratki opis** | Administratori sustava mogu, u dogovoru s knjižnicom, dodati zaposlenike te knjižnice u sustav, što uključuje davanje korisničkih podataka koje onda zaposlenici knjižnice mogu koristiti kako bi se prijavili i koristili aplikaciju. Administratori mogu i ažurirati podatke o zaposlenicima, dodati nove te brisati određene zaposlenike, ukoliko knjižnica to zatraži. Prije dodavanja zaposlenika knjižnice, administratori u sustav dodaju i knjižnicu koja će biti povezana na te zaposlenike. |
@@ -369,7 +371,7 @@ Autor: _Viktor Lovrić_
 ### 2.4. Funkcionalnost 4
 Autor: _David Matijanić_
 
-#### 2.4.1. Specifikacija slučaja korištenja "XYZ"
+#### 2.4.1. Specifikacija slučaja korištenja "Posudba knjiga"
 | **Posudba knjiga** | **F04** |
 | - | - |
 | **Kratki opis** | Zaposlenik može knjigu koju član želi pročitati zabilježiti kao posuđenu od tog člana. Član u aplikaciji odluči da će posuditi knjigu te kada dođe fizički u knjižnicu, zaposlenik skenira barkodove knjige i članske iskaznice člana te se u sustavu ta knjiga bilježi kao posuđena. Određuje se datum trajanja posudbe te zaposlenik vidi sve posudbe, a članovi knjižnice također vide sve svoje posudbe, prijašnje i sadašnje. |
