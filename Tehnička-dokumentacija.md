@@ -445,6 +445,7 @@ Autor: _Magdalena Markovinović_
 ![Dijagram aktivnosti za fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz06_jpg.JPG)
 
 #### 2.6.2. Dijagram klasa
+![Dijagram klasa za fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1b5f61588302c961302ccb0594f54dc804b69b2b/Documentation/Dijagram%20klasa%20fz06_jpg.JPG)
 
 ### 2.7. Funkcionalnost 7
 
