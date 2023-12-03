@@ -347,6 +347,7 @@ Autor: _Magdalena Markovinović_
 ![Dijagram aktivnosti za fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/202095fb45fecd4276d4feafd9d7e94f0a96da96/Documentation/Dijagram%20aktivnosti%20fz02_jpg.JPG)
 
 #### 2.2.3. Dijagram klasa
+![Dijagram klasa za fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/cc570d45e31252b8a0efe340b7d66915b63a58fd/Documentation/Dijagram%20klasa%20fz02_jpg.JPG)
 
 ### 2.3. Funkcionalnost 3
 Autor: _Viktor Lovrić_
@@ -464,6 +465,7 @@ Autor: _Magdalena Markovinović_
 ![Dijagram aktivnosti za fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz07_jpg.JPG)
 
 #### 2.7.3. Dijagram klasa
+![Dijagram klasa za fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/cc570d45e31252b8a0efe340b7d66915b63a58fd/Documentation/Dijagram%20klasa%20fz07_jpg.JPG)
 
 ### 2.8. Funkcionalnost 8
 Autor: _Viktor Lovrić_
