@@ -391,7 +391,13 @@ Autor: _David Matijanić_
 | **Preconditions** | Član je prijavljen u sustav.<br>Zaposlenik je prijavljen u sustav. |
 | **Post-conditions** | Član je posudio knjigu i posudba je zabilježena. |
 
-#### 2.4.2. Dijagram za fz04 (neki dijagram)
+### 2.4.2. Dijagram podataka za F04
+
+-------------------------------------------------
+
+#### 2.4.3. Dijagram klasa za F04
+
+![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f04.png)
 
 ### 2.5. Funkcionalnost 5
 Autor: _David Matijanić_
@@ -409,7 +415,13 @@ Autor: _David Matijanić_
 | **Preconditions** | Posudba postoji (ne može se vraćati knjiga koja nije posuđena)!<br>Zaposlenik je prijavljen u sustav. |
 | **Post-conditions** | Posudba je zabilježena kao "vraćena" ili "vraćena s kašnjenjem".<br>Knjiga je vraćena na stanje. |
 
-#### 2.5.2. Dijagram za fz05 (neki dijagram)
+### 2.5.2. Dijagram podataka za F05
+
+-------------------------------------------------
+
+#### 2.5.3. Dijagram klasa za F05
+
+![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f05.png)
 
 ### 2.6. Funkcionalnost 6
 
