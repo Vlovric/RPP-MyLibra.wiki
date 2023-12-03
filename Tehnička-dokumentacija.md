@@ -560,13 +560,14 @@ Autor: _Viktor Lovrić_
 | **Post-conditions** | Korisnikova recenzija postaje vidljiva svim članovima knjižnice. |
 
 #### 2.10.2. Dijagram podataka
-![Digitaliziranje_knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/20ffdbc5-eb16-4210-b4eb-ebe545d57f8a)
+![Digitaliziranje_knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz10.png)
+
 
 #### 2.10.3. Dijagram klasa
-![Recenzije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/f032e183-034e-4de0-8b47-6307285cbbac)
+![Recenzije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz10.jpg)
 
 #### 2.10.3. Dijagram aktivnosti
-![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/de0adaa7-6214-440b-8605-9d2e53b91bda)
+![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz10.jpg)
 
 
 ### 2.11. Funkcionalnost 11
@@ -584,14 +585,14 @@ Autor: _Viktor Lovrić_
 | **Preconditions** | Korisnik je prijavljen u aplikaciju. Korisnik ima ulogu zaposlenika. |
 | **Post-conditions** | Zaposlenik uspješno analizira statistiku poslovanja te sprema generirani izvještaj na računalo. |
 
-#### 2.10.2. Dijagram podataka
-![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/1cf44c0e-7580-444c-b9d3-634aea990e5a)
+#### 2.11.2. Dijagram podataka
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz11.png)
 
-#### 2.10.3. Dijagram klasa
-![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/d80da2d1-4673-4e67-8cfe-4ea3f095003d)
+#### 2.11.3. Dijagram klasa
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz11.jpg)
 
-#### 2.10.3. Dijagram aktivnosti
-![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/3ae1e665-4f69-4275-b59a-f55e1a79d9c6)
+#### 2.11.3. Dijagram aktivnosti
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz11.jpg)
 
 
 ### 2.12. Funkcionalnost 12
@@ -611,13 +612,13 @@ Autor: _Viktor Lovrić_
 
 
 #### 2.10.2. Dijagram podataka
-![Digitaliziranje_knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/caf35462-7611-4872-9349-e3dc4371da30)
+![Digitaliziranje_knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz12.png)
 
-#### 2.10.3. Dijagram klasa
-![Digitalizirane_knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/227c71f3-a237-45e5-8c32-19ce7f673751)
+#### 2.12.3. Dijagram klasa
+![Digitalizirane_knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz12.jpg)
 
-#### 2.10.3. Dijagram aktivnosti
-![Digizaliziranje_Knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/60f2117a-1e63-48c0-aa1d-41bc10baac2e)
+#### 2.12.3. Dijagram aktivnosti
+![Digizaliziranje_Knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnost%20fz12.jpg)
 
 ## 3. Kompletan model podataka (Era model)
 
