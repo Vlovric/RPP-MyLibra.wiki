@@ -318,13 +318,17 @@ Autor: _David Matijanić_
 | **Preconditions** | Administrator ima svoje pristupne podatke. |
 | **Post-conditions** | Zaposlenik knjižnice sada ima korisničke podatke sa kojima se može prijaviti u sustav. |
 
-### 2.1.2. Dijagram podataka za F01
+#### 2.1.2. Dijagram podataka za F01
 
 ![Dijagram podataka za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f01.png)
 
 #### 2.1.3. Dijagram klasa za F01
 
 ![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f01.png)
+
+### 2.1.4. Dijagram slijeda za F01
+
+![Dijagram slijedaza F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f01.png)
 
 
 ### 2.2. Funkcionalnost 2
@@ -392,7 +396,7 @@ Autor: _David Matijanić_
 | **Preconditions** | Član je prijavljen u sustav.<br>Zaposlenik je prijavljen u sustav. |
 | **Post-conditions** | Član je posudio knjigu i posudba je zabilježena. |
 
-### 2.4.2. Dijagram podataka za F04
+#### 2.4.2. Dijagram podataka za F04
 
 ![Dijagram podataka za F04](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f0405.png)
 
@@ -416,7 +420,7 @@ Autor: _David Matijanić_
 | **Preconditions** | Posudba postoji (ne može se vraćati knjiga koja nije posuđena)!<br>Zaposlenik je prijavljen u sustav. |
 | **Post-conditions** | Posudba je zabilježena kao "vraćena" ili "vraćena s kašnjenjem".<br>Knjiga je vraćena na stanje. |
 
-### 2.5.2. Dijagram podataka za F05
+#### 2.5.2. Dijagram podataka za F05
 
 ![Dijagram podataka za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f0405.png)
 
