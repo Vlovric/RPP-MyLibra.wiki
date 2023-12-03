@@ -625,4 +625,4 @@ Autor: _Viktor Lovrić_
 ![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/ERA%20eng%20model.png)
 
 ## 4. Kompletan dijagram klasa
-![image](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/be893e86-5452-40ee-9fee-6e96ec532817)
+![Dijagram klasa](hhttps://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20kompletni.png)
