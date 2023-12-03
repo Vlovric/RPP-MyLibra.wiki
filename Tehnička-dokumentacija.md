@@ -289,9 +289,6 @@ Autor: _David Matijanić_
 - **NFZ-7** - Korisničke uloge bit će izolirane tako da niti jedna uloga ne može vidjeti ono što nije toj ulozi namijenjeno.
 - **NFZ-8** - Knjižnice će biti izolirane tako da svi korisnici vezani uz određenu knjižnicu čitaju, mijenjaju, pišu i brišu samo one podatke vezane uz tu knjižnicu. Samo admini imaju uvid u sve knjižnice u sustavu. Svi ostali korisnici imaju osjećaj kao da se u sustavu nalazi samo njihova knjižnica.
 
-### 1.5. Skice zaslona
-
-## 2. Dizajn softverskog sustava
 
 ## 2. Dizajn softverskog sustava
 
@@ -575,19 +572,3 @@ Autor: _Viktor Lovrić_
 ## 3. Kompletan model podataka (Era model)
 
 ![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/ERA%20eng%20model.png)
-
-## 4. Podaci o testiranju
-
-Ovdje navodimo i opisujemo podatke o testiranju.
-
-## 5. Podešavanje razvojne okoline
-
-Ovdje opisujemo podešavanje razvojne okoline.
-
-## 6. Uvođenje programa u rad
-
-Ovdje opisujemo uvođenje programa u rad.
-
-### 6.1. Deinstalacija programa
-
-Ovdje opisati deinstalaciju programa.
