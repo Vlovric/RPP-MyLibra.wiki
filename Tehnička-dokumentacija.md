@@ -545,6 +545,7 @@ Autor: _Viktor Lovrić_
 ![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/a2951d9a1f843ca8e8597a083e177b632daf6f09/Documentation/F09%20aktivnost.jpg)
 
 ### 2.10. Funkcionalnost 10
+Autor: _Domagoj Hegedušić_
 
 #### 2.10.1. Specifikacija slučaja korištenja "Pisanje i pregled recenzija"
 | **Pisanje i pregled recenzija** | **F010** |
@@ -571,6 +572,7 @@ Autor: _Viktor Lovrić_
 
 
 ### 2.11. Funkcionalnost 11
+Autor: _Domagoj Hegedušić_
 
 #### 2.11.1. Specifikacija slučaja korištenja "Statistika poslovanja"
 | **Statistika poslovanja** | **F011** |
@@ -596,6 +598,7 @@ Autor: _Viktor Lovrić_
 
 
 ### 2.12. Funkcionalnost 12
+Autor: _Domagoj Hegedušić_
 
 #### 2.12.1. Specifikacija slučaja korištenja "Čitanje digitaliziranih knjiga"
 | **Čitanje digitaliziranih knjiga** | **F012** |
