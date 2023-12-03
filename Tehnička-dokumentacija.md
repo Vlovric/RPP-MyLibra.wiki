@@ -406,6 +406,15 @@ Autor: _David Matijanić_
 
 ![Dijagram klasa za F04](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f04.png)
 
+### 2.4.4. Dijagrami slijeda za F04
+
+Pregled knjige na strani člana:
+![Dijagram slijeda za F04 - član](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f04%20-%20clan.png)
+
+Označavanje posudbe na strani zaposlenika:
+![Dijagram slijeda za F04 - zaposlenik](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f04%20-%20zaposlenik.png)
+
+
 ### 2.5. Funkcionalnost 5
 Autor: _David Matijanić_
 
@@ -429,6 +438,11 @@ Autor: _David Matijanić_
 #### 2.5.3. Dijagram klasa za F05
 
 ![Dijagram klasa za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f05.png)
+
+### 2.5.4. Dijagram slijeda za F05
+
+![Dijagram slijeda za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f05.png)
+
 
 ### 2.6. Funkcionalnost 6
 
