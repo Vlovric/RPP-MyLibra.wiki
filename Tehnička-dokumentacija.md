@@ -565,7 +565,7 @@ Autor: _Domagoj Hegedušić_
 
 
 #### 2.10.3. Dijagram klasa
-![Recenzije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz10.jpg)
+![Recenzijee](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/ecc47a5b5ae1cd154a9a4a64d03bb83725ec7e4f/Documentation/Dijagram%20klasa%20fz10.jpg)
 
 #### 2.10.3. Dijagram aktivnosti
 ![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz10.jpg)
