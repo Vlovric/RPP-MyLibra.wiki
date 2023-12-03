@@ -320,7 +320,7 @@ Autor: _David Matijanić_
 
 ### 2.1.2. Dijagram podataka za F01
 
--------------------------------------------------
+![Dijagram podataka za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f01.png)
 
 #### 2.1.3. Dijagram klasa za F01
 
@@ -393,11 +393,11 @@ Autor: _David Matijanić_
 
 ### 2.4.2. Dijagram podataka za F04
 
--------------------------------------------------
+![Dijagram podataka za F04](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f0405.png)
 
 #### 2.4.3. Dijagram klasa za F04
 
-![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f04.png)
+![Dijagram klasa za F04](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f04.png)
 
 ### 2.5. Funkcionalnost 5
 Autor: _David Matijanić_
@@ -417,11 +417,11 @@ Autor: _David Matijanić_
 
 ### 2.5.2. Dijagram podataka za F05
 
--------------------------------------------------
+![Dijagram podataka za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Model%20podataka%20f0405.png)
 
 #### 2.5.3. Dijagram klasa za F05
 
-![Dijagram klasa za F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f05.png)
+![Dijagram klasa za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20klasa%20f05.png)
 
 ### 2.6. Funkcionalnost 6
 
