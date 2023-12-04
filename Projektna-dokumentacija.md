@@ -17,7 +17,7 @@ Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Zaduženj
 ------------  | ------------------- | ----- | --------------------- | ----------------
 David Matijanić | dmatijani21@student.foi.hr | 0016153844 | dmatijani | Administriranje sustava, Posudba knjiga, Vraćanje knjige.
 Viktor Lovrić | vlovric21@student.foi.hr | 0016154953 | vlovric21 | Pretraživanje i filtriranje knjiga, Rezervacija knjige, Upravljanje katalogom knjiga
-Domagoj Hegedušić | dhegedusi21@student.foi.hr | 0016153732 | dhegedusi21 | Pisanje i pregled recenzija, Statistika poslovanja.
+Domagoj Hegedušić | dhegedusi21@student.foi.hr | 0016153732 | dhegedusi21 | Pisanje i pregled recenzija, Statistika poslovanja, Digitaliziranje knjiga.
 Magdalena Markovinović  | mmarkovin21@student.foi.hr | 0016155896 | mmarkoovin21 | Prijava i odjava, Upravljanje članstvom, Pisanje i čitanje obavijesti.
 ## 3. Plan projekta
 
