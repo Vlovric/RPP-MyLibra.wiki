@@ -625,7 +625,7 @@ Autor: _Domagoj Hegedušić_
 
 ## 3. Kompletan model podataka (Era model)
 
-![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/ERA%20eng%20model.png)
+![Era model](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6ded258e310ef2773e81ed60e7545c3b81b28917/Documentation/ERA%20eng%20doradeno.png)
 
 ## 4. Kompletan dijagram klasa
 ![Dijagram klasa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20kompletni.png)
