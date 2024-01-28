@@ -24,7 +24,7 @@ Magdalena Markovinović  | mmarkovin21@student.foi.hr | 0016155896 | mmarkoovin2
 ### 3.1. Metodološki pristup
 Autori: Magdalena Markovinović
 
-Pregledavanjem korisničkih zahtjeva i dogovorom između članova tima zaključeno je da je najbolje odabrati inkrementalni pristup svakom radi poboljšanja funkcionalnosti i radi nemogućnosti isporuke aplikacije bez grešaka primjenom vodopadne metode. Za pristup dizajniranju odabrali smo bottom-up pristup jer već u fazi planiranja imamo viziju entiteta koji će nam biti potrebni za izradu projekta.
+Pregledavanjem korisničkih zahtjeva i dogovorom između članova tima zaključeno je da je najbolje odabrati vodopadni pristup kako bismo prvo razradili dokumentaciju, sve zahtjeve i skice i dobili detaljnu sliku sustava kojeg čemo razviti. Za pristup dizajniranju odabrali smo bottom-up pristup jer već u fazi planiranja imamo viziju entiteta koji će nam biti potrebni za izradu projekta. Faze vodopadnog pristupa kojeg ćemo provesti su: planiranje, analiza, dizajn, implementacija i testiranje.
 
 ### 3.2. Terminski plan projekta
 Autori: Magdalena Markovinović
