@@ -248,7 +248,7 @@ Autor: _Domagoj Hegedušić_
 | - | - |
 | **Zahtjev** | Sustav će omogućiti zaposlenicima uvid u statistiku poslovanja (pregled najpopularnijih knjiga, pregled korisnika, posudbi)
 | **Obrazloženje** | Funkcionalnost predstavlja ključni alat za zaposlenike knjižnice kako bi dobili sveobuhvatan uvid u ključne aspekte poslovanja. Ova funkcionalnost omogućuje zaposlenicima pristup detaljnim statističkim podacima koji su ključni za donošenje važnih odluka, optimizaciju resursa te poboljšanje efikasnosti usluga knjižnice. Zaposlenici će imati mogućnost pregleda statistika poslovanja koristeći različite kriterije i poglede što uključuje pregled po kategorijama knjiga ili drugim relevantnim parametrima koji će omogućiti prilagodljivost analize prema specifičnim uslugama. Zaposlenici će također moći pratiti statistiku vezanu uz posudbe i vraćanja knjiga što pomaže u praćenju popularnosti određenih naslova i optimizaciji zaliha te u boljem razumijevanju interesa članova kako bi potencijalno prilagodili svoju ponudu. Važno je napomenuti da će postojati i financijski pregled koji će prikazivati prihode od članarina kako bi se lakše pratila financijska stabilnost knjižnice te kako bi se mogao bolje planirati budžet knjižnice i pravovremeno prepoznati potrebu za prilagođavanjem financija. Funkcionalnost je dizajnirana kako bi bila prilagodljiva specifičnim zahtjevima knjižnice i kako bi osigurala sigurnost statističkih podataka zbog osjetljivih informacija o poslovanju knjižnice. Pristup statistici ograničen je samo na zaposlenike knjižnice radi očuvanja povjerljivosti informacija.|
-| **Način provjere** | **Testni scenarij 1:** Zaposlenik pregledava cjelokupnu statistiku knjižnice. **Provjera 1:** Osigurati da se sva statistika pravilno prikazuje te pravovremeno ažurira i sprema u bazu podataka. Također se treba uvjeriti da se statistika prikazuje samo zaposlenicima, a ne svim članovima knjižnice. <br> **Testni scenarij 2:** Zaposlenik želi analizirati posuđivanja i vraćanja knjiga. **Provjera 3:** Zaposlenik mora moći pregledati statistiku vezanu uz posuđivanje i vraćanje knjiga. Treba osigurati da se statistički podaci ažuriraju u stvarnom vremenu kako bi se održavalo trenutno stanje knjižničnog inventara. <br> **Testni scenarij 4:** Zaposlenik pregledava statistiku vezanu uz žanrove. **Provjera 4:** Mora se prikazati sva statistika vezana uz članstvo, uključujući prijave, obnove članstva, trenutni broj članova i slično. Potvrditi da se statistički podaci o članstvu ažuriraju dosljedno s promjenama u članstvu. <br> **Testni scenarij 5:** Zaposlenik želi pregledati financijsku statistiku. **Provjera 5:** Zaposleniku se prikazuje financijska statistika, što uključuje prihode od članarina, kazni i drugih usluga. Podaci se trebaju točno prikazivati i ažurirati prema stvarnim transakcijama. <br> **Testni scenarij 6:** Sustav omogućuje prilagodljivost i skalabilnost. **Provjera 6:** Provjeriti da se sustav prilagođava u odnosu na obujam poslovanja (povećanje broja članova, knjiga itd.). Osigurati da sustav omogućuje brzu i učinkovitu analizu čak i uz povećanje podataka. <br> **Testni scenarij 7:** Zaposlenik generira izvještaj pritiskom na gumb. **Provjera 7:** Potvrditi da se izvještaj pravilno generira te da se svi podaci iz statistike pravilno prebacuju na izvještaj. |
+| **Način provjere** | **Testni scenarij 1:** Zaposlenik pregledava cjelokupnu statistiku knjižnice. **Provjera 1:** Osigurati da se sva statistika pravilno prikazuje te pravovremeno ažurira i sprema u bazu podataka. Također se treba uvjeriti da se statistika prikazuje samo zaposlenicima, a ne svim članovima knjižnice. <br> **Testni scenarij 2:** Zaposlenik želi analizirati posuđivanja i vraćanja knjiga. **Provjera 3:** Zaposlenik mora moći pregledati statistiku vezanu uz posuđivanje i vraćanje knjiga. Treba osigurati da se statistički podaci ažuriraju u stvarnom vremenu kako bi se održavalo trenutno stanje knjižničnog inventara. <br> **Testni scenarij 4:** Zaposlenik pregledava statistiku vezanu uz žanrove. **Provjera 4:** Mora se prikazati sva statistika vezana uz posuđivanje žanrova. Potvrditi da se statistički podaci ažuriraju dosljedno s promjenama u posudbama. <br> **Testni scenarij 5:** Zaposlenik želi pregledati financijsku statistiku. **Provjera 5:** Zaposleniku se prikazuje financijska statistika. Podaci se trebaju točno prikazivati i ažurirati prema stvarnim transakcijama. <br> **Testni scenarij 6:** Sustav omogućuje prilagodljivost i skalabilnost. **Provjera 6:** Provjeriti da se sustav prilagođava u odnosu na obujam poslovanja (povećanje broja članova, knjiga itd.). Osigurati da sustav omogućuje brzu i učinkovitu analizu čak i uz povećanje podataka. |
 | **Prioritet** | 2 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
@@ -258,8 +258,8 @@ Autor: _Domagoj Hegedušić_
 | **Identifikator** | **F12** |
 | - | - |
 | **Zahtjev** | Sustav će omogućiti članovima čitanje digitaliziranih knjiga unutar aplikacije. |
-| **Obrazloženje** | Funkcionalnost predstavlja element modernizacije knjižničnih usluga unutar softvera. Cilj je omogućiti članovima knjižnice pristup digitalnim verzijama knjiga putem softvera što donosi niz prednosti u odnosu na fizičko podizanje knjige. Raspon dostupnih naslova se može svakodnevno povećavati, a članovi će moći te knjige čitati izravno unutar MyLibra aplikacije, eliminirajući potrebu za dodatnim alatima ili vanjskim platformama. Sustav također omogućuje članovima da istovremeno posuđuju knjige, a i čitaju digitalne, što povećava fleksibilnost knjižničnog iskustva. Funkcionalnost također održava suvremene trendove i prilagođava se potrebama članova koji preferiraju digitalne formate. Digitalno čitanje knjiga povećava dostupnost osobama s posebnim potrebama, omogućavajući prilagodbu fontova, pozadine i drugih parametara. Također, osobe koje se suočavaju s ograničenjima poput smanjene pokretljivosti ili otežanog pristupa knjižnici imaju velike koristi od ovog oblika čitanja knjiga. |
-| **Način provjere** | **Testni scenarij 1:** Član odabire digitalnu knjigu za čitanje. **Provjera 1:** Provjeriti da član može pregledati dostupne digitalne knjige u aplikaciji. Potvrditi da član može odabrati knjigu za čitanje. <br> **Testni scenarij 2:** Član čita digitalnu knjigu unutar aplikacije. **Provjera 2**: Osigurati da član može otvoriti odabranu digitalnu knjigu i čitati je unutar aplikacije. Provjeriti jesu li funkcionalnosti poput pomicanja stranica i povećavanja ispravno implementirane. <br> **Testni scenarij 3:** Član želi čitati digitalnu i fizičku knjigu istovremeno. **Provjera 3:** Provjeriti može li član posuditi drugu knjigu dok još uvijek čita digitalnu knjigu. Osigurati da sustav ispravno upravlja istovremenim čitanjem digitalne knjige i posuđivanjem nove. <br> **Testni scenarij 4:**  Povećanje dostupnosti za različite korisničke skupine. **Provjera 4:** Osigurati da su opcije prilagodbe veličine fonta, pozadine i sličnog dostupne korisnicima s posebnim potrebama. Uvjeriti se da su funkcionalnosti prilagodbe intuitivne i prijateljske za korisnike s posebnim potrebama. <br> **Testni scenarij 5:** Obratiti pozornost na sigurnost digitalnih knjiga. **Provjera 5:** Osigurati da softver poštuje autorska prava te spriječiti neovlašteno kopiranje i distribuciju digitalnih knjiga.|
+| **Obrazloženje** | Funkcionalnost predstavlja element modernizacije knjižničnih usluga unutar softvera. Cilj je omogućiti članovima knjižnice pristup digitalnim verzijama knjiga putem softvera što donosi niz prednosti u odnosu na fizičko podizanje knjige. Raspon dostupnih naslova se može svakodnevno povećavati, a članovi će moći te knjige čitati izravno unutar MyLibra aplikacije, eliminirajući potrebu za dodatnim alatima ili vanjskim platformama. Sustav također omogućuje članovima da istovremeno posuđuju knjige, a i čitaju digitalne, što povećava fleksibilnost knjižničnog iskustva. Funkcionalnost također održava suvremene trendove i prilagođava se potrebama članova koji preferiraju digitalne formate. Također, osobe koje se suočavaju s ograničenjima poput smanjene pokretljivosti ili otežanog pristupa knjižnici imaju velike koristi od ovog oblika čitanja knjiga. |
+| **Način provjere** | **Testni scenarij 1:** Član odabire digitalnu knjigu za čitanje. **Provjera 1:** Provjeriti da član može pregledati dostupne digitalne knjige u aplikaciji. Potvrditi da član može odabrati knjigu za čitanje. <br> **Testni scenarij 2:** Član čita digitalnu knjigu unutar aplikacije. **Provjera 2**: Osigurati da član može otvoriti odabranu digitalnu knjigu i čitati je unutar aplikacije. Provjeriti jesu li funkcionalnosti poput pomicanja stranica i povećavanja ispravno implementirane. <br> **Testni scenarij 3:** Član želi čitati digitalnu i fizičku knjigu istovremeno. **Provjera 3:** Provjeriti može li član posuditi drugu knjigu dok još uvijek čita digitalnu knjigu. Osigurati da sustav ispravno upravlja istovremenim čitanjem digitalne knjige i posuđivanjem nove. <br> **Testni scenarij 4:**  Povećanje dostupnosti za različite korisničke skupine. **Provjera 4:** Osigurati da su opcije prilagodbe veličine fonta dostupne korisnicima s posebnim potrebama. Uvjeriti se da su funkcionalnosti prilagodbe intuitivne i prijateljske za korisnike s posebnim potrebama. <br> **Testni scenarij 5:** Obratiti pozornost na sigurnost digitalnih knjiga. **Provjera 5:** Osigurati da softver poštuje autorska prava te spriječiti neovlašteno kopiranje i distribuciju digitalnih knjiga.|
 | **Prioritet** | 4 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
@@ -610,7 +610,10 @@ Autor: _Domagoj Hegedušić_
 #### 2.10.3. Dijagram aktivnosti
 ![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz10.jpg)
 
-#### 2.10.4. Prikaz ekrana ,,Dodaj novu recenziju"
+#### 2.10.4. Prikaz ekrana ,,Sve recenzije"
+![Sve recenzije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F10%20-%20Sve%20recenzije.png)
+
+#### 2.10.5. Prikaz ekrana ,,Dodaj novu recenziju"
 ![Dodaj novu recenziju](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F10%20-%20Nova%20Recenzija.png)
 
 ### 2.11. Funkcionalnost 11
@@ -619,15 +622,15 @@ Autor: _Domagoj Hegedušić_
 #### 2.11.1. Specifikacija slučaja korištenja "Statistika poslovanja"
 | **Statistika poslovanja** | **F011** |
 | - | - |
-| **Kratki opis** | Sustav omogućuje zaposlenicima pregled statistike poslovanja i generiranje izvještaja za pojedinu statistiku. |
+| **Kratki opis** | Sustav omogućuje zaposlenicima pregled statistike poslovanja. |
 | **Sudionici** | Zaposlenik knjižnice |
 | **Okidač** | Zaposlenik ima potrebu za analizom statistike knjižnice. |
 | **Iznimke** | Nije primjenjivo. |
 | **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
-| **Standardni proces** | (1) Zaposlenik odabire opciju za pregled statistike. <br>(2) Zaposlenik odabire vrstu statistike koju želi pregledati (financijska statistika, statistika članstva, statistika posudbi i sl.). <br>(3) Zaposleniku se prikazuje odabrana statistika. <br>(4) Nakon pregleda statistike, zaposlenik odabire opciju "Kreiraj izvještaj". <br>(5) Zaposleniku se otvara novi ekran s prikazanim izvještajem. <br>(6) Zaposlenik sprema izvještaj na računalo u obliku pdf-a. |
+| **Standardni proces** | (1) Zaposlenik odabire opciju za pregled statistike. <br>(2) Zaposlenik odabire vrstu statistike koju želi pregledati (financijska statistika, statistika recenzija, statistika posudbi i sl.). <br>(3) Zaposleniku se prikazuje odabrana statistika. <br>(4) Zaposlenik analizira statistiku. |
 | **Alternativni proces** | Nije primjenjivo. |
 | **Preconditions** | Korisnik je prijavljen u aplikaciju. Korisnik ima ulogu zaposlenika. |
-| **Post-conditions** | Zaposlenik uspješno analizira statistiku poslovanja te sprema generirani izvještaj na računalo. |
+| **Post-conditions** | Zaposlenik uspješno analizira statistiku poslovanja. |
 
 #### 2.11.2. Dijagram podataka
 ![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz11.png)
@@ -637,6 +640,18 @@ Autor: _Domagoj Hegedušić_
 
 #### 2.11.3. Dijagram aktivnosti
 ![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz11.jpg)
+
+#### 2.11.4. Prikaz ekrana ,,Najpopularnije knjige"
+![Najpopularnije knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Najpopularnije%20knjige.png)
+
+#### 2.11.4. Prikaz ekrana ,,Najpopularniji žanrovi"
+![Najpopularniji žanrovi](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Najpopularniji%20%C5%BEanrovi.png)
+
+#### 2.11.4. Prikaz ekrana ,,Prihodi"
+![Prihodi](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Prihodi.png)
+
+#### 2.11.4. Prikaz ekrana ,,Statistika recenzija"
+![Statistika recenzija](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Statistika%20Recenzija.png)
 
 
 ### 2.12. Funkcionalnost 12
@@ -650,10 +665,10 @@ Autor: _Domagoj Hegedušić_
 | **Okidač** | Korisnik želi čitati knjigu bez odlaska u knjižnicu te odabire opciju digitalnog čitanja. |
 | **Iznimke** | Nije primjenjivo. |
 | **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
-| **Standardni proces** | (1) Korisnik filtrira knjige prema opciji "Digitalne" te mu se prikazuje ekran svih digitaliziranih knjiga. <br>(2) Korisnik odabire digitalnu knjigu koju želi čitati. <br>(3) Korisniku se otvara novi ekran koji prikazuje knjigu unutar aplikacije. <br>(4) Korisnik prilagođava veličinu fonta i boju pozadine prema svojim potrebama. <br>(5) Korisnik čita knjigu te po završetku čitanja dodaje oznaku da zna do koje stranice je došao. |
+| **Standardni proces** | (1) Korisnik filtrira knjige prema opciji "Digitalne" te mu se prikazuje ekran svih digitaliziranih knjiga. <br>(2) Korisnik odabire digitalnu knjigu koju želi čitati. <br>(3) Korisniku se otvara novi ekran koji prikazuje knjigu unutar aplikacije. <br>(4) Korisnik čita knjigu te po završetku gasi aplikaciju |
 | **Alternativni proces** | Nije primjenjivo. |
 | **Preconditions** | Korisnik je prijavljen u aplikaciju. |
-| **Post-conditions** | Korisniku je uspješno omogućena opcija čitanja knjige bez odlaska u knjižnicu i podizanja iste |
+| **Post-conditions** | Korisniku je uspješno omogućena opcija čitanja knjige bez odlaska u knjižnicu i podizanja iste. |
 
 
 #### 2.10.2. Dijagram podataka
@@ -664,6 +679,9 @@ Autor: _Domagoj Hegedušić_
 
 #### 2.12.3. Dijagram aktivnosti
 ![Digizaliziranje_Knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnost%20fz12.jpg)
+
+#### 2.11.4. Prikaz ekrana ,,Digitalizirane knjige"
+![Digitalizirane knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F12%20-%20Digitalizirane%20knjige.png)
 
 ## 3. Kompletan model podataka (Era model)
 
