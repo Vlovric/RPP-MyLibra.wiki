@@ -353,6 +353,17 @@ Autor: _Magdalena Markovinović_
 #### 2.2.4. Dijagram aktivnosti
 ![Dijagram aktivnosti za fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/202095fb45fecd4276d4feafd9d7e94f0a96da96/Documentation/Dijagram%20aktivnosti%20fz02_jpg.JPG)
 
+#### 2.2.5. Skica ekrana "Prozor za prijavu"
+![Prozor za prijavu fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz02_ProzorZaprijavu.JPG)
+
+#### 2.2.6. Skica ekrana "Zaslon administratora"
+![Zaslon administratora fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz02_ProzorAdministratora.JPG)
+
+#### 2.2.7. Skica ekrana "Zaslon zaposlenika"
+![Zaslon zaposlenika fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz02_ProzorZaposlenika.JPG)
+
+#### 2.2.8. Skica ekrana "Zaslon člana knjižnice"
+![Zaslon člana knjižnice fz02](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz2_Prozor%C4%8Clana.JPG)
 
 ### 2.3. Funkcionalnost 3
 Autor: _Viktor Lovrić_
