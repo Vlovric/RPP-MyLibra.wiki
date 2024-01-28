@@ -610,6 +610,8 @@ Autor: _Domagoj Hegedušić_
 #### 2.10.3. Dijagram aktivnosti
 ![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz10.jpg)
 
+#### 2.10.4. Prikaz ekrana ,,Dodaj novu recenziju"
+![Dodaj novu recenziju](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F10%20-%20Nova%20Recenzija.png)
 
 ### 2.11. Funkcionalnost 11
 Autor: _Domagoj Hegedušić_
