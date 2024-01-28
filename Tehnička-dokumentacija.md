@@ -536,6 +536,18 @@ Autor: _Magdalena Markovinović_
 #### 2.7.4. Dijagram aktivnosti
 ![Dijagram aktivnosti za fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz07_jpg.JPG)
 
+#### 2.7.5. Skica ekrana "Zaslon svih obavijesti za zaposlenika"
+![Zaslon svih obavijesti za zaposlenika fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz07_SveObavijestiZaposlenik.JPG)
+
+#### 2.7.6. Skica ekrana "Zaslon za pisanje nove obavijesti"
+![Zaslon za pisanje nove obavijesti fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz07_Ure%C4%91ivanjeObavijestiZaposlenik.JPG)
+
+#### 2.7.7. Skica ekrana "Zaslon svih obavijesti za člana knjižnice"
+![Zaslon svih obavijesti za člana knjižnice fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz07_SveObavijesti%C4%8Clan.JPG)
+
+#### 2.7.8. Skica ekrana "Zaslon detalja obavijesti"
+![Zaslon detalja obavijesti fz07](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz07_DetaljiObavijesti%C4%8Clan.JPG)
+
 ### 2.8. Funkcionalnost 8
 Autor: _Viktor Lovrić_
 
