@@ -382,6 +382,28 @@ Autor: _Viktor Lovrić_
 #### 2.3.5. Dijagram aktivnosti arhiviranja knjige
 ![Dijagram aktivnosti arhiviranja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f22a5bf6eb3716cd902b97fd3a2384a13d70478c/Documentation/F03%20aktivnost%20arhiviranje.jpg)
 
+#### 2.3.6. Skica ekrana "Odabir radnje"
+![Skica ekrana "Odabir radnje"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20OpcijeKataloga.png)
+
+#### 2.3.7. Skica ekrana "Unos nove knjige"
+![Skica ekrana "Unos nove knjige"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20UnosKnjige.png)
+
+#### 2.3.8. Skica ekrana "Unos novog žanra"
+![Skica ekrana "Unos novog žanra"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20NoviZanr.png)
+
+#### 2.3.9. Skica ekrana "Unos novog autora"
+![Skica ekrana "Unos novog autora"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20NoviAutor.png)
+
+#### 2.3.10. Skica ekrana "Dodajte nove primjerke knjige"
+![Skica ekrana "Dodajte nove primjerke knjige"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20PrimjerciKnjige.png)
+
+#### 2.3.11. Skica ekrana "Arhivirajte knjige"
+![Skica ekrana "Arhivirajte knjige"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20ArhiviranjeKnjige.png)
+
+#### 2.3.12. Skica ekrana "Arhiva"
+![Skica ekrana "Arhiva"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F03%20-%20Arhiva.png)
+
+
 ### 2.4. Funkcionalnost 4
 Autor: _David Matijanić_
 
@@ -519,6 +541,15 @@ Autor: _Viktor Lovrić_
 #### 2.8.4. Dijagram aktivnosti
 ![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f9246472f8c48a6bd1a4a3059cbd3efdd122b90e/Documentation/F08%20aktivnost.jpg)
 
+#### 2.8.5. Skica ekrana "Pretraživanje kataloga knjižnice"
+![Skica ekrana "Pretraživanje kataloga knjižnice"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F08%20-%20PretrazivanjeKnjiga.png)
+
+#### 2.8.6. Skica ekrana "Informacije o knjizi"
+![Skica ekrana "Informacije o knjizi"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F08%20-%20DetaljiKnjige.png)
+
+#### 2.8.7. Skica ekrana "Želim pročitati"
+![Skica ekrana "Želim pročitati"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F08%20-%20ZelimProcitati.png)
+
 ### 2.9. Funkcionalnost 9
 Autor: _Viktor Lovrić_
 
@@ -543,6 +574,15 @@ Autor: _Viktor Lovrić_
 
 #### 2.9.4. Dijagram aktivnosti
 ![Dijagram aktivnosti](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/a2951d9a1f843ca8e8597a083e177b632daf6f09/Documentation/F09%20aktivnost.jpg)
+
+#### 2.9.5. Skica ekrana "Informacije o knjizi" kada član može rezervirati
+![Skica ekrana "Informacije o knjizi" kada član može rezervirati](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F09%20-%20RezervirajDetaljiKnjige.png)
+
+#### 2.9.6. Skica ekrana "Informacije o knjizi" kada je član rezervirao
+![Skica ekrana "Informacije o knjizi" kada je član rezervirao](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F09%20-%20RezerviranoDetaljiKnjige.png)
+
+#### 2.9.7. Skica ekrana "Rezervacije"
+![Skica ekrana "Rezervacije"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/1cd2646eaa611cf505a3be5729ac65d54c7f9add/Documentation/F09%20-%20ListaRezervacija.png)
 
 ### 2.10. Funkcionalnost 10
 Autor: _Domagoj Hegedušić_
