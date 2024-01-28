@@ -1,1 +1,1 @@
-Dokumentacija je inicijalno ovdje napisana te će kasnije biti ubačena u aplikaciju.
+Korisnička dokumentacija je integrirana u samu aplikaciju pristiskom gumba F1. Korisnička dokumentacija se razlikuje ovisno o tome koja vrsta korisnika je prijavljena.
