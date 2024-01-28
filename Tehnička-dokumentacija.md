@@ -502,6 +502,15 @@ Autor: _Magdalena Markovinović_
 #### 2.6.4. Dijagram aktivnosti
 ![Dijagram aktivnosti za fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/f4a71ab8cd0c86c77d3100a6d30f4d37ea93a4c2/Documentation/Dijagram%20aktivnosti%20fz06_jpg.JPG)
 
+#### 2.6.5. Skica ekrana "Zaslon za upravljanje članovima knjižnice"
+![Zaslon za upravljanje članovima knjižnice fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz06_Upravljanje%C4%8Clanovima.JPG)
+
+#### 2.6.6. Skica ekrana "Zaslon za registraciju člana knjižnice"
+![Zaslon za registraciju člana knjižnice fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz06_Registracija%C4%8Clana.JPG)
+
+#### 2.6.7. Skica ekrana "Zaslon za uređivanje člana knjižnice"
+![Zaslon za uređivanje člana knjižnice fz06](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/57e576cc48c77233483febfc19e59ba109e51de0/Documentation/fz06_Ure%C4%91ivanjePostoje%C4%87eg%C4%8Clana.JPG)
+
 ### 2.7. Funkcionalnost 7
 
 #### 2.7.1. Specifikacija slučaja korištenja "Pisanje i čitanje obavijesti"
