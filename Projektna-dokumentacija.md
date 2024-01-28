@@ -34,7 +34,8 @@ Faza razvoja | Opis | Rok
 Planiranje projekta | Analizirati i dokumentirati potrebe naručitenja, definirati početne funkcionalne zahtjeve kako bi se izradila detaljnija analiza | 24.10.2023.
 Detaljna analiza zahtjeva | Detaljnije dokumentirati funkcionalne zahtjeve, popratiti zahtjeve dijagramima i naručitelju dostaviti okvirnu ponudu za projekt.  | 3.12.2023.
 Dizajn arhitekture sustava | Izrada modela i dijagrama koji opisuju arhitekturu i rad programskog rješenja | 3.12.2023.
-Implementacija programskog proizvoda i dizajn korisničkog sučelja  | Izgraditi arhitekturu sustava definiranu u projektnoj dokumentaciji i dizajnirati izgled aplikacije | 23.1.2023.
+Implementacija programskog proizvoda i dizajn korisničkog sučelja  | Izgraditi arhitekturu sustava definiranu u projektnoj dokumentaciji i dizajnirati izgled aplikacije | 23.1.2024.
+Testiranje aplikacije | Testirati sve slučajeve svih funkcionalnosti aplikacije | 28.1.2024.
 
 ### 3.3. Zaduženja članova tima
 Autori: Magdalena Markovinović
