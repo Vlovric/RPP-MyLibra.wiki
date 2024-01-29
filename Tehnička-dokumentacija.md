@@ -299,9 +299,6 @@ U slučaju korištenja su četiri aktora: administrator, zaposlenik knjižnice, 
 
 ![Dijagram slučajeva korištenja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/Use%20Case%20Diagram.jpg)
 
-![Arhitektura sustava](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/d99d82d48581e7d172134377ce78ca4ee0b6f614/Documentation/Arhitektura%20sustava-1.jpg
-)
-
 ### 2.1. Funkcionalnost 1
 Autor: _David Matijanić_
 
@@ -745,3 +742,7 @@ Autor: _Domagoj Hegedušić_
 
 ## 4. Kompletan dijagram klasa
 ![Dijagram klasa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20kompletni.png)
+
+## 5. Arhitektura sustava
+![Arhitektura sustava](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/d99d82d48581e7d172134377ce78ca4ee0b6f614/Documentation/Arhitektura%20sustava-1.jpg
+)
