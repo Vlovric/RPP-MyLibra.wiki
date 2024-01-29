@@ -327,6 +327,18 @@ Autor: _David Matijanić_
 
 ![Dijagram slijedaza F01](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f01.png)
 
+#### 2.1.5. Skica ekrana "Prikaz svih knjižnica"
+![Skica ekrana "Prikaz svih knjižnica"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f01_1_prikazSvihKnjiznica.png)
+
+#### 2.1.6. Skica ekrana "Prikaz svih zaposlenika"
+![Skica ekrana "Prikaz svih zaposlenika"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f01_2_prikazSvihZaposlenika.png)
+
+#### 2.1.7. Skica ekrana "Dodavanje nove knjižnice ili uređivanje postojeće"
+![Skica ekrana "Dodavanje nove knjižnice ili uređivanje postojeće"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f01_3_dodavanjeNoveKnjiznice.png)
+
+#### 2.1.8. Skica ekrana "Dodavanje novog zaposlenika ili uređivanje postojećeg"
+![Skica ekrana "Dodavanje novog zaposlenika ili uređivanje postojećeg"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f01_4_dodavanjeNovogZaposlenika.png)
+
 
 ### 2.2. Funkcionalnost 2
 
