@@ -459,6 +459,12 @@ Pregled knjige na strani člana:
 Označavanje posudbe na strani zaposlenika:
 ![Dijagram slijeda za F04 - zaposlenik](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f04%20-%20zaposlenik.png)
 
+#### 2.4.5. Skica ekrana "Prikaz svih posudbi"
+![Skica ekrana "Prikaz svih posudbi"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f04_1_prikazPosudbi.png)
+
+#### 2.4.6. Skica ekrana "Nova posudba"
+![Skica ekrana "Nova posudba"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f04_2_novaPosudba.png)
+
 
 ### 2.5. Funkcionalnost 5
 Autor: _David Matijanić_
@@ -487,6 +493,9 @@ Autor: _David Matijanić_
 ### 2.5.4. Dijagram slijeda za F05
 
 ![Dijagram slijeda za F05](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/Dijagram%20slijeda%20f05.png)
+
+#### 2.5.5. Skica ekrana "Vraćanje posudbe"
+![Skica ekrana "Vraćanje posudbe"](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/master/Documentation/f05_1_vracanjeKnjige.png)
 
 
 ### 2.6. Funkcionalnost 6
