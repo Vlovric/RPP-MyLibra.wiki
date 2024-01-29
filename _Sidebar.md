@@ -40,3 +40,4 @@
         - [F12 - Čitanje digitaliziranih knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/wiki/Tehni%C4%8Dka-dokumentacija#212-funkcionalnost-12)
 3. [Kompletan model podataka](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/wiki/Tehni%C4%8Dka-dokumentacija#3-kompletan-model-podataka-era-model)
 4. [Kompletan dijagram klasa](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/wiki/Tehni%C4%8Dka-dokumentacija#4-kompletan-dijagram-klasa)
+5. [Skica arhitekture aplikacije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/wiki/Tehni%C4%8Dka-dokumentacija#5-arhitektura-sustava)
