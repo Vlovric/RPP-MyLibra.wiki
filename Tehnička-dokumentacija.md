@@ -660,13 +660,13 @@ Autor: _Domagoj Hegedušić_
 #### 2.10.3. Dijagram klasa
 ![Recenzijee](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/ecc47a5b5ae1cd154a9a4a64d03bb83725ec7e4f/Documentation/Dijagram%20klasa%20fz10.jpg)
 
-#### 2.10.3. Dijagram aktivnosti
+#### 2.10.4. Dijagram aktivnosti
 ![Recenzijet](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz10.jpg)
 
-#### 2.10.4. Prikaz ekrana ,,Sve recenzije"
+#### 2.10.5. Prikaz ekrana ,,Sve recenzije"
 ![Sve recenzije](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F10%20-%20Sve%20recenzije.png)
 
-#### 2.10.5. Prikaz ekrana ,,Dodaj novu recenziju"
+#### 2.10.6. Prikaz ekrana ,,Dodaj novu recenziju"
 ![Dodaj novu recenziju](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F10%20-%20Nova%20Recenzija.png)
 
 ### 2.11. Funkcionalnost 11
@@ -697,13 +697,13 @@ Autor: _Domagoj Hegedušić_
 #### 2.11.4. Prikaz ekrana ,,Najpopularnije knjige"
 ![Najpopularnije knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Najpopularnije%20knjige.png)
 
-#### 2.11.4. Prikaz ekrana ,,Najpopularniji žanrovi"
+#### 2.11.5. Prikaz ekrana ,,Najpopularniji žanrovi"
 ![Najpopularniji žanrovi](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Najpopularniji%20%C5%BEanrovi.png)
 
-#### 2.11.4. Prikaz ekrana ,,Prihodi"
+#### 2.11.6. Prikaz ekrana ,,Prihodi"
 ![Prihodi](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Prihodi.png)
 
-#### 2.11.4. Prikaz ekrana ,,Statistika recenzija"
+#### 2.11.7. Prikaz ekrana ,,Statistika recenzija"
 ![Statistika recenzija](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Statistika%20Recenzija.png)
 
 
@@ -724,16 +724,16 @@ Autor: _Domagoj Hegedušić_
 | **Post-conditions** | Korisniku je uspješno omogućena opcija čitanja knjige bez odlaska u knjižnicu i podizanja iste. |
 
 
-#### 2.10.2. Dijagram podataka
+#### 2.12.2. Dijagram podataka
 ![Digitaliziranje_knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz12.png)
 
 #### 2.12.3. Dijagram klasa
 ![Digitalizirane_knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz12.jpg)
 
-#### 2.12.3. Dijagram aktivnosti
+#### 2.12.4. Dijagram aktivnosti
 ![Digizaliziranje_Knjiga](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnost%20fz12.jpg)
 
-#### 2.11.4. Prikaz ekrana ,,Digitalizirane knjige"
+#### 2.12.5. Prikaz ekrana ,,Digitalizirane knjige"
 ![Digitalizirane knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F12%20-%20Digitalizirane%20knjige.png)
 
 ## 3. Kompletan model podataka (Era model)
