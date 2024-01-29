@@ -292,12 +292,15 @@ Autor: _David Matijanić_
 
 ## 2. Dizajn softverskog sustava
 
-### 2.0. Opis slučajeva korištenja
+### 2.0. Opis slučajeva korištenja i arhitektura sustava
 Autor: _Viktor Lovrić_
 
 U slučaju korištenja su četiri aktora: administrator, zaposlenik knjižnice, član knjižnice i sam sustav MyLibra. Administrator, zaposlenik i član se obavezno moraju prijaviti u sustav (F02) nakon čega mogu koristiti sustav. Administrator može dodavati knjižnice i zaposlenike (F01). Zaposlenik nakon prijavljivanja u sustav (F02) može registrirati nove članove (F06), dodavati ili uklanjati knjige sa stanja (F03), upravljati posudbama (F04), upravljati vraćanjem knjiga (F05), pregledavati statistike poslovanja (F11) ili pisati obavijesti za članove knjižnice (F07). Član knjižnice nakon prijavljivanja (F02) može čitati obavijesti (F07), pretraživati knjige (F08), rezervirati knjige ako nisu na stanju (F09), čitati digitalizirane knjige (F12), posuditi knjige fizičkim dolaskom u knjižnicu (F04), vratiti knjige fizičkim dolaskom u knjižnicu (F05) i pisati recenzije na vraćene knjige (F10). Sam sustav MyLibra ima slučaj korištenja generirati statistiku poslovanja koju onda zaposlenik može pregledati  (F11).
 
 ![Dijagram slučajeva korištenja](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/Use%20Case%20Diagram.jpg)
+
+![Arhitektura sustava](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/d99d82d48581e7d172134377ce78ca4ee0b6f614/Documentation/Arhitektura%20sustava-1.jpg
+)
 
 ### 2.1. Funkcionalnost 1
 Autor: _David Matijanić_
