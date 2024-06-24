@@ -101,6 +101,8 @@ Glavne funkcije softverskog rješenja i njihovi opisi:
 ---
 - **Čitanje digitaliziranih knjiga** - Knjižnica nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije.
 ---
+- **Najposuđenije knjige** - Članovi će moći pregledati Top 10 najposuđenijih knjiga.
+---
 
 #### 1.2.3. Karakteristike korisnika
 Razlikujemo **tri** uloge korisnika:
