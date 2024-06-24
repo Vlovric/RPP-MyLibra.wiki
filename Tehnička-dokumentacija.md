@@ -265,6 +265,18 @@ Autor: _Domagoj Hegedušić_
 | **Prioritet** | 4 |
 | **Izvor/Podrijetlo** | Uprava knjižnice |
 
+
+
+#### 1.3.11. Funkcionalni zahtjev 11
+Autor: _Domagoj Hegedušić_
+
+| **Identifikator** | **F13** |
+| - | - |
+| **Zahtjev** | Sustav će omogućiti korisnicima pregled Top 10 najposuđenijih knjiga.
+| **Obrazloženje** | Omogućivanjem pregleda najposuđenijih knjiga poboljšat će se zadovoljstvo korisnika te opća kvaliteta softvera. Korisnici bi mogli biti zadovoljniji jer će im ova funkcionalnost dozvoliti upoznavanje s novim knjigama, a tako i s trenutačnim trendom te će moći vidjeti što se drugim članovima knjižnice sviđa te možda otkriti neko novo zanimljivo djelo. |
+| **Prioritet** | 4 |
+| **Izvor/Podrijetlo** | Uprava knjižnice |
+
 ### 1.4. Nefunkcionalni zahtjevi
 Autor: _David Matijanić_
 
@@ -643,7 +655,7 @@ Autor: _Viktor Lovrić_
 Autor: _Domagoj Hegedušić_
 
 #### 2.10.1. Specifikacija slučaja korištenja "Pisanje i pregled recenzija"
-| **Pisanje i pregled recenzija** | **F010** |
+| **Pisanje i pregled recenzija** | **F10** |
 | - | - |
 | **Kratki opis** | Aplikacija će omogućiti članovima knjižnice pisanje recenzija na pročitane knjige i pregled recenzija od drugih korisnika. |
 | **Sudionici** | Član knjižnice |
@@ -675,7 +687,7 @@ Autor: _Domagoj Hegedušić_
 Autor: _Domagoj Hegedušić_
 
 #### 2.11.1. Specifikacija slučaja korištenja "Statistika poslovanja"
-| **Statistika poslovanja** | **F011** |
+| **Statistika poslovanja** | **F11** |
 | - | - |
 | **Kratki opis** | Sustav omogućuje zaposlenicima pregled statistike poslovanja. |
 | **Sudionici** | Zaposlenik knjižnice |
@@ -713,7 +725,7 @@ Autor: _Domagoj Hegedušić_
 Autor: _Domagoj Hegedušić_
 
 #### 2.12.1. Specifikacija slučaja korištenja "Čitanje digitaliziranih knjiga"
-| **Čitanje digitaliziranih knjiga** | **F012** |
+| **Čitanje digitaliziranih knjiga** | **F12** |
 | - | - |
 | **Kratki opis** | Aplikacija nudi članovima mogućnost čitanja određenih digitalnih knjiga unutar aplikacije. |
 | **Sudionici** | Član knjižnice |
@@ -737,6 +749,36 @@ Autor: _Domagoj Hegedušić_
 
 #### 2.12.5. Prikaz ekrana ,,Digitalizirane knjige"
 ![Digitalizirane knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F12%20-%20Digitalizirane%20knjige.png)
+
+
+### 2.11. Funkcionalnost 13
+Autor: _Domagoj Hegedušić_
+
+#### 2.13.1. Specifikacija slučaja korištenja "Najposuđenije knjige"
+| **Statistika poslovanja** | **F13** |
+| - | - |
+| **Kratki opis** | Sustav omogućuje članovima pregled Top 10 najposuđenijih knjiga. |
+| **Sudionici** | Član knjižnice |
+| **Okidač** | Član želi pregledati koje se knjige najviše posuđuju. |
+| **Iznimke** | Nije primjenjivo. |
+| **Stanje sustava nakon pojave iznimke** | Nije primjenjivo. |
+| **Standardni proces** | (1) Član odabire opciju za pregled najposuđenijih knjiga. <br>(4) Član vidi ekran s najposuđenijim knjigama. |
+| **Alternativni proces** | Nije primjenjivo. |
+| **Preconditions** | Korisnik je prijavljen u aplikaciju. Korisnik ima ulogu člana knjižnice. |
+| **Post-conditions** | Član može uspješno pregledati koje su najposuđenije knjige. |
+
+#### 2.13.2. Dijagram podataka
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz11.png)
+
+#### 2.13.3. Dijagram klasa
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz11.jpg)
+
+#### 2.13.3. Dijagram aktivnosti
+![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz11.jpg)
+
+#### 2.13.4. Prikaz ekrana ,,Top 10 knjiga"
+![Najpopularnije knjige](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/157dd0c707f1752f936548e4e23960a8afc964a3/Documentation/F11%20-%20Najpopularnije%20knjige.png)
+
 
 ## 3. Kompletan model podataka (Era model)
 
