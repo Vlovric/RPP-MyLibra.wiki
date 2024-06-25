@@ -771,7 +771,7 @@ Autor: _Domagoj Hegedušić_
 ![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20podataka%20fz11.png)
 
 #### 2.13.3. Dijagram klasa
-![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20klasa%20fz11.jpg)
+![F13_Klase drawio](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/assets/126573471/b9e99954-37b6-4b5a-9e1c-949ce3f81106)
 
 #### 2.13.3. Dijagram aktivnosti
 ![Statistika](https://github.com/foivz/rpp23-project-dmatijani-mmarkovin-vlovric-dhegedusi/blob/6bc29872f01098fe392d78f53cda80f848f8c4ca/Documentation/Dijagram%20aktivnosti%20fz11.jpg)
